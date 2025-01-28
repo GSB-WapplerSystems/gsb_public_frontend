@@ -1,0 +1,187 @@
+/*
+ * SPDX-FileCopyrightText: 2025 Bundesrepublik Deutschland, vertreten durch das BMI/ITZBund
+ *
+ * SPDX-License-Identifier: GPL-3.0-or-later
+ */
+
+// pagination
+
+.pagination {
+  justify-content: center;
+
+  padding-top: 0.5625rem;
+
+  @include media-breakpoint-up(sm) {
+    padding-top: 2.125rem;
+  }
+
+  .page {
+    &-item,
+    &-link {
+      align-items: center;
+      display: flex;
+      height: 32px;
+      justify-content: center;
+
+      @include media-breakpoint-up(sm) {
+        height: 42px;
+      }
+    }
+
+    &-item {
+      padding: 0 4px;
+      position: relative;
+
+      &:not(.no-border) {
+        &::before,
+        &::after {
+          background-color: var(--bs-secondary);
+          content: "";
+          display: block;
+          height: 32px;
+          mask-image: url("../Images/Icons/stroke.svg");
+          mask-position: center;
+          mask-repeat: no-repeat;
+          mask-size: 1px 28px;
+          opacity: .2;
+          position: absolute;
+          top: 0;
+          width: 1px;
+
+          @media (forced-colors: active) {
+            background-image: url("../Images/Icons/stroke.svg");
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: 1px 28px;
+          }
+
+          @include media-breakpoint-up(sm) {
+            height: 42px;
+            mask-size: 1px 42px;
+          }
+        }
+
+        &::before {
+          left: -1px;
+        }
+
+        &::after {
+          right: 0;
+        }
+      }
+    }
+
+    &-link {
+      border-radius: 50%;
+      margin: 0 8px !important;
+      width: 32px;
+
+      @include media-breakpoint-up(sm) {
+        width: 42px;
+      }
+    }
+
+    &-nolink {
+      border: none;
+      width: 32px;
+
+      @include media-breakpoint-up(sm) {
+        width: 42px;
+      }
+
+      &:hover,
+      &:focus,
+      &:active {
+        background-color: transparent;
+        color: var(--bs-secondary);
+      }
+    }
+
+    &-first,
+    &-back,
+    &-forward,
+    &-last {
+      position: relative;
+
+      &::before {
+        background-color: var(--bs-secondary);
+        content: "";
+        display: block;
+        height: 32px;
+        left: -2px;
+        mask-position: center;
+        mask-repeat: no-repeat;
+        mask-size: 20px;
+        position: absolute;
+        top: -2px;
+        width: 32px;
+
+        @media (forced-colors: active) {
+          background-position: center;
+          background-repeat: no-repeat;
+          background-size: 20px;
+        }
+
+        @include media-breakpoint-up(sm) {
+          height: 42px;
+          mask-size: 24px;
+          width: 42px;
+        }
+      }
+
+      &:hover,
+      &:focus,
+      &:active {
+        &::before {
+          background-color: var(--bs-white);
+        }
+      }
+    }
+
+    &-first {
+      &::before {
+        mask-image: url("../Images/Icons/icon-chevron-double-left.svg");
+
+        @media (forced-colors: active) {
+          background-image: url("../Images/Icons/icon-chevron-double-left.svg");
+        }
+      }
+    }
+
+    &-back {
+      &::before {
+        mask-image: url("../Images/Icons/icon-chevron-left.svg");
+
+        @media (forced-colors: active) {
+          background-image: url("../Images/Icons/icon-chevron-left.svg");
+        }
+      }
+    }
+
+    &-forward {
+      &::before {
+        mask-image: url("../Images/Icons/icon-chevron-right.svg");
+
+        @media (forced-colors: active) {
+          background-image: url("../Images/Icons/icon-chevron-right.svg");
+        }
+      }
+    }
+
+    &-last {
+      &::before {
+        mask-image: url("../Images/Icons/icon-chevron-double-right.svg");
+
+        @media (forced-colors: active) {
+          background-image: url("../Images/Icons/icon-chevron-double-right.svg");
+        }
+      }
+    }
+  }
+
+  .no-border {
+    .page-link {
+      margin: 0 3px !important;
+    }
+  }
+}

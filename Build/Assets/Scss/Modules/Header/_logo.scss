@@ -1,0 +1,107 @@
+/*
+ * SPDX-FileCopyrightText: 2025 Bundesrepublik Deutschland, vertreten durch das BMI/ITZBund
+ *
+ * SPDX-License-Identifier: GPL-3.0-or-later
+ */
+
+// logo
+
+.logo {
+  margin-right: 60px;
+
+  &-wrapper {
+    align-items: flex-start;
+    display: flex;
+  }
+
+  a {
+    display: inline-block;
+    max-width: 100%;
+    position: relative;
+  }
+
+  &-complete {
+    &-big {
+      height: 80px;
+      max-height: 80px;
+      width: auto;
+
+      .sticky & {
+        display: none !important;
+      }
+    }
+
+    &-small {
+      .sticky & {
+        display: block !important;
+        height: 40px;
+        max-height: 40px;
+        width: auto;
+      }
+    }
+  }
+
+  #eagle,
+  #text {
+    fill: var(--bs-body-color)
+  }
+
+  #eagle {
+    flex: 1 0 auto;
+    height: 33px;
+    max-width: 36px;
+    width: 36px;
+  }
+
+  #flag {
+    flex: 1 0 auto;
+    height: 92px;
+    margin-left: 9px;
+    max-width: 6px;
+    transition: height .2s linear;
+    width: 6px;
+
+    @include media-breakpoint-down(lg) {
+      height: 36px;
+    }
+
+    .sticky & {
+      height: 36px;
+    }
+  }
+
+  #text {
+    height: auto;
+    max-width: 80%;
+
+    .sticky & {
+      display: none;
+      opacity: 0;
+    }
+  }
+
+  &-additional {
+    align-items: center;
+    border-bottom: 2px solid var(--bs-gray-500);
+    justify-content: flex-start;
+    margin-bottom: 16px;
+    padding-bottom: 16px;
+
+    &-headline {
+      color: var(--bs-gray-800);
+      font-size: 14px;
+      margin-right: 1rem;
+    }
+
+    &-img {
+      img {
+        max-height: 60px;
+        width: auto;
+      }
+    }
+
+    .sticky & {
+      display: none !important;
+    }
+  }
+}

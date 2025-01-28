@@ -1,0 +1,70 @@
+/*
+ * SPDX-FileCopyrightText: 2025 Bundesrepublik Deutschland, vertreten durch das BMI/ITZBund
+ *
+ * SPDX-License-Identifier: GPL-3.0-or-later
+ */
+
+// accordion
+
+.accordion {
+  &-body {
+    overflow: hidden;
+  }
+
+  &-button {
+    @include font-size(20px);
+    font-weight: 700;
+  }
+
+  &-item {
+    border-width: 0 0 1px;
+    margin-bottom: 0;
+  }
+
+  .frame-type-ce_accordion {
+    margin-bottom: -33px;
+    margin-left: -20px;
+    margin-right: -20px;
+
+    .accordion {
+      &-button {
+        background-color: var(--bs-focus-ring-color);
+      }
+
+      &-body {
+        background-color: var(--bs-focus-ring-color);
+      }
+    }
+  }
+}
+
+.filter-accordion {
+  .accordion-item {
+    background-color: transparent;
+  }
+}
+
+.accordion-button:not(.collapsed)::after {
+  background-color: var(--bs-secondary);
+  background-image: none;
+  mask-image: url("../Images/Icons/icon-chevron-down.svg");
+  mask-position: center;
+  mask-repeat: no-repeat;
+
+  @media (forced-colors: active) {
+    background-image: url("../Images/Icons/icon-chevron-down.svg");
+  }
+}
+
+.accordion-button::after {
+  background-color: var(--bs-secondary);
+  background-image: none;
+  mask-image: url("../Images/Icons/icon-chevron-down.svg");
+  mask-position: center;
+  mask-repeat: no-repeat;
+  mask-size: 22px;
+
+  @media (forced-colors: active) {
+    background-image: url("../Images/Icons/icon-chevron-down.svg");
+  }
+}

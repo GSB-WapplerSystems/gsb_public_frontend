@@ -1,0 +1,198 @@
+/*
+ * SPDX-FileCopyrightText: 2025 Bundesrepublik Deutschland, vertreten durch das BMI/ITZBund
+ *
+ * SPDX-License-Identifier: GPL-3.0-or-later
+ */
+
+// lists
+
+ul {
+  &.ce-row {
+    list-style: none;
+    padding-left: 0;
+  }
+
+  &.list-group-horizontal {
+    .text-center & {
+      justify-content: center;
+    }
+  }
+}
+
+.main-container .ce-bodytext {
+  ul,
+  ol {
+    margin-bottom: 16px;
+
+    &.list-unstyled {
+      list-style: none;
+      margin-left: 0;
+      padding-left: 0;
+    }
+
+    &.list-inline {
+      list-style: none;
+      margin-left: 0;
+      padding-left: 0;
+
+      li {
+        display: inline-block;
+
+        span {
+          &.bold {
+            padding: 3px 7px;
+          }
+        }
+
+        &:not(:last-child) {
+          margin-right: 2px;
+        }
+      }
+    }
+
+    ul,
+    ol {
+      margin-bottom: 8px;
+      margin-top: 8px;
+    }
+
+    li.list-unstyled,
+    li.list-scroll {
+      list-style: none !important;
+      margin-left: -30px;
+      padding-left: 0 !important;
+
+      ul {
+        margin-left: 24px;
+      }
+    }
+
+    li.list-scroll {
+      a {
+        .icon {
+          display: inline-block;
+          height: 22px;
+          margin-right: 8px;
+          position: relative;
+          top: 3px;
+          width: 22px;
+
+          &::after {
+            background-color: var(--bs-secondary);
+            content: "";
+            display: block;
+            height: 22px;
+            left: 0;
+            mask-image: url("../Images/Icons/icon-scroll.svg");
+            mask-position: center;
+            mask-repeat: no-repeat;
+            mask-size: 22px;
+            position: absolute;
+            top: 0;
+            width: 22px;
+
+            @media (forced-colors: active) {
+              background-image: url("../Images/Icons/icon-scroll.svg");
+              background-size: 22px;
+              mask: none !important;
+            }
+          }
+        }
+      }
+    }
+
+    span {
+      &.small {
+        position: relative;
+      }
+    }
+  }
+
+  ul {
+    list-style: disc;
+    padding-left: 30px;
+
+    span {
+      &.small {
+        top: -5px;
+      }
+    }
+
+    &.list-group-horizontal {
+      flex-wrap: wrap;
+      margin-bottom: 16px;
+
+      li {
+        margin-bottom: 0;
+      }
+    }
+
+    ul {
+      list-style: circle;
+    }
+
+    li {
+      color: var(--bs-black);
+      font-size: 22px;
+      margin-bottom: 16px;
+      position: relative;
+
+      &::marker {
+        color: var(--bs-black);
+        font-size: 36px;
+        line-height: .5;
+      }
+
+      li {
+        margin-bottom: 8px;
+      }
+
+      &:last-child {
+        margin-bottom: 0;
+      }
+    }
+
+    &.grid {
+      list-style: none;
+      margin-bottom: 8px;
+      padding-left: 0;
+
+      ul {
+        margin-bottom: 16px;
+      }
+    }
+  }
+
+  ol {
+    list-style: decimal-leading-zero;
+    padding-left: 32px;
+    position: relative;
+
+    span {
+      &.small {
+        top: -2px;
+      }
+    }
+
+    li {
+      margin-bottom: 16px;
+      padding-left: 8px;
+      position: relative;
+
+      li {
+        margin-bottom: 8px;
+      }
+
+      &:last-child {
+        margin-bottom: 0;
+      }
+    }
+  }
+
+  &.teaser-content {
+    ul {
+      list-style: none;
+      padding-left: 0;
+    }
+  }
+}
