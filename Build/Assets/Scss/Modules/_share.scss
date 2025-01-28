@@ -1,0 +1,118 @@
+/*
+ * SPDX-FileCopyrightText: 2025 Bundesrepublik Deutschland, vertreten durch das BMI/ITZBund
+ *
+ * SPDX-License-Identifier: GPL-3.0-or-later
+ */
+
+// share
+$facebook: #3b5998;
+$twitter: #000;
+$youtube: #f00;
+$instagram: #aa2fbb;
+
+.social-media {
+  a {
+    align-items: center;
+    background-color: var(--bs-white);
+    border: 2px solid var(--bs-white);
+    border-radius: 50%;
+    display: flex;
+    height: 48px;
+    justify-content: center;
+    position: relative;
+    transition: all .2s ease-in-out;
+    width: 48px;
+
+    &:hover,
+    &:focus,
+    &:active {
+      outline-color: var(--bs-white) !important;
+      outline-offset: 2px;
+
+      &.facebook {
+        border-color: $facebook;
+
+        .icon-facebook {
+          background-color: $facebook;
+        }
+      }
+
+      &.twitter {
+        border-color: $twitter;
+
+        .icon-twitter {
+          background-color: $twitter;
+        }
+      }
+
+      &.youtube {
+        border-color: $youtube;
+
+        .icon-youtube {
+          background-color: $youtube;
+        }
+      }
+
+      &.instagram {
+        border-color: $instagram;
+
+        .icon-instagram {
+          background-color: $instagram;
+        }
+      }
+    }
+  }
+
+  .icon {
+    background-color: var(--bs-secondary);
+    border-radius: 50%;
+    display: block;
+    height: 40px;
+    mask-position: center;
+    mask-repeat: no-repeat;
+    mask-size: 32px;
+    position: relative;
+    width: 40px;
+
+    @media (forced-colors: active) {
+      background-color: transparent;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: 32px;
+      mask: none !important;
+    }
+
+    &-facebook {
+      mask-image: url("../Images/Icons/icon-facebook.svg");
+
+      @media (forced-colors: active) {
+        background-image: url("../Images/Icons/icon-facebook.svg");
+      }
+    }
+
+    &-twitter {
+      mask-image: url("../Images/Icons/icon-twitter.svg");
+
+      @media (forced-colors: active) {
+        background-image: url("../Images/Icons/icon-twitter.svg");
+      }
+    }
+
+    &-youtube {
+      mask-image: url("../Images/Icons/icon-youtube.svg");
+
+      @media (forced-colors: active) {
+        background-image: url("../Images/Icons/icon-youtube.svg");
+      }
+    }
+
+    &-instagram {
+      mask-image: url("../Images/Icons/icon-instagram.svg");
+
+      @media (forced-colors: active) {
+        background-image: url("../Images/Icons/icon-instagram.svg");
+      }
+    }
+  }
+}
+

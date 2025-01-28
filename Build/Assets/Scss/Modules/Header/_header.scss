@@ -1,0 +1,102 @@
+/*
+ * SPDX-FileCopyrightText: 2025 Bundesrepublik Deutschland, vertreten durch das BMI/ITZBund
+ *
+ * SPDX-License-Identifier: GPL-3.0-or-later
+ */
+
+// header
+
+.active-nav-body {
+  height: 100%;
+  overflow: hidden;
+  position: relative;
+  width: 100%;
+}
+
+.header {
+  &-text {
+    color: var(--bs-secondary);
+    padding-right: 8px;
+  }
+
+  &-wrapper {
+    padding: 0;
+    transition: opacity .2s ease-in-out;
+    width: 100%;
+
+    &.active-nav {
+      height: 100% !important;
+      overflow-y: scroll;
+    }
+
+    &-bg {
+      align-items: center;
+      background-color: var(--bs-white);
+      border-bottom: 2px solid var(--bs-gray-100);
+      display: flex;
+      padding: 16px 0 8px;
+      width: 100%;
+      z-index: 1030;
+
+      .sticky & {
+        padding-bottom: 16px;
+      }
+
+      @include media-breakpoint-down(lg) {
+        padding-bottom: 16px;
+      }
+    }
+  }
+}
+
+.main-meta {
+  .dropdown-item {
+    &:hover,
+    &:focus,
+    &:active,
+    &.active {
+      background-color: $gray-100;
+      outline-offset: -2px;
+    }
+  }
+
+  strong {
+    &.dropdown-item {
+      &-strong {
+        text-decoration: underline;
+      }
+
+      &:hover,
+      &:focus,
+      &:active {
+        background-color: transparent !important;
+        color: var(--bs-secondary);
+        text-decoration: underline;
+      }
+    }
+  }
+}
+
+.layer {
+  backdrop-filter: blur(20px);
+  background: rgb(255 255 255 / 90%);
+  color: var(--bs-secondary);
+  display: none;
+  height: 100%;
+  position: absolute;
+  width: 100%;
+  z-index: 6;
+
+  .active-nav-body &,
+  .active-nav-body-mobile & {
+    display: block;
+  }
+}
+
+.brand-topline {
+  @include  transition();
+
+  .sticky & {
+    max-height: 0;
+  }
+}

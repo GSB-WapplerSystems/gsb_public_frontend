@@ -1,0 +1,140 @@
+/*
+ * SPDX-FileCopyrightText: 2025 Bundesrepublik Deutschland, vertreten durch das BMI/ITZBund
+ *
+ * SPDX-License-Identifier: GPL-3.0-or-later
+ */
+
+.grid {
+  &-fullsize {
+    margin: 0 calc(-50vw + 50%);
+  }
+
+  &-imgbg {
+    height: 100%;
+    opacity: .7;
+    position: absolute;
+    width: 100%;
+  }
+
+  &-bg {
+    background-position: left top;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100%;
+    left: 0;
+    position: absolute;
+    top: 0;
+    width: 100%;
+  }
+
+  &-light {
+    color: var(--bs-body-bg);
+
+    p {
+      color: var(--bs-body-bg);
+    }
+
+    a {
+      color: var(--bs-body-bg);
+
+      &:hover,
+      &:focus,
+      &:active {
+        outline-color: var(--bs-body-bg) !important;
+      }
+    }
+
+    .caption {
+      background-color: var(--bs-body-color);
+      color: var(--bs-body-bg);
+    }
+
+    .btn {
+      border-color: var(--bs-body-bg);
+
+      &:hover,
+      &:focus,
+      &:active {
+        outline-color: var(--bs-body-bg) !important;
+        outline-offset: 2px;
+      }
+    }
+  }
+
+  &-cols {
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+      @include font-size(24px);
+    }
+
+    .lead {
+      @include font-size(22px);
+    }
+
+    > .container-wrapper {
+      > .container {
+        margin-bottom: 32px;
+        padding: 48px 32px 16px;
+
+        @include media-breakpoint-up(md) {
+          padding: 48px 80px 16px;
+        }
+
+        @include media-breakpoint-up(lg) {
+          padding: 48px 96px 16px;
+        }
+
+        @include media-breakpoint-up(xl) {
+          margin-bottom: 48px;
+          padding: 80px 109px 64px;
+        }
+      }
+    }
+
+    .img-icon {
+      border-radius: 50%;
+      height: 60px !important;
+      left: -10px;
+      overflow: hidden;
+      position: absolute;
+      top: -30px;
+      width: 60px !important;
+
+      @include media-breakpoint-up(lg) {
+        height: 100px !important;
+        left: -20px;
+        top: -20px;
+        width: 100px !important;
+      }
+
+      @include media-breakpoint-up(md) {
+        height: 80px !important;
+        left: -15px;
+        top: -30px;
+        width: 80px !important;
+      }
+
+      @include media-breakpoint-down(sm) {
+        left: 0;
+      }
+
+      @include media-breakpoint-up(xl) {
+        height: 120px !important;
+        left: -60px;
+        top: -60px;
+        width: 120px !important;
+      }
+    }
+  }
+}
+
+.row-cols-md-2 > .col,
+.row-cols-lg-2 > .col,
+.row-cols-lg-3 > .col,
+.row-cols-lg-4 > .col {
+  margin-bottom: 32px;
+}

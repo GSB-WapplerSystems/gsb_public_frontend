@@ -1,0 +1,15 @@
+# SPDX-FileCopyrightText: 2025 Bundesrepublik Deutschland, vertreten durch das BMI/ITZBund
+#
+# SPDX-License-Identifier: GPL-3.0-or-later
+
+#######################
+#### Template Path ####
+#######################
+
+lib {
+  containerContentElement {
+    templateRootPaths {
+      30 = EXT:gsb_public_frontend/Resources/Private/Templates/Container/
+    }
+  }
+}

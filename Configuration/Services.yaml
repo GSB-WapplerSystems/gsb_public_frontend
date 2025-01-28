@@ -1,0 +1,24 @@
+# SPDX-FileCopyrightText: 2025 Bundesrepublik Deutschland, vertreten durch das BMI/ITZBund
+#
+# SPDX-License-Identifier: GPL-3.0-or-later
+
+services:
+  _defaults:
+    public: false
+    autowire: true
+    autoconfigure: true
+
+  ITZBund\GsbPublicFrontend\:
+    resource: '../Classes/*'
+    exclude: '../Classes/Domain/Model/*'
+
+
+  ITZBund\GsbPublicFrontend\EventListener\TrademarkData:
+    public: true
+    tags:
+      - name: event.listener
+        identifier: 'gsb_public_frontend/render-trademark-data-logo'
+        method: 'getLogo'
+      - name: event.listener
+        identifier: 'gsb_public_frontend/render-trademark-data-text'
+        method: 'getText'

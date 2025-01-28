@@ -1,0 +1,308 @@
+/*
+ * SPDX-FileCopyrightText: 2025 Bundesrepublik Deutschland, vertreten durch das BMI/ITZBund
+ *
+ * SPDX-License-Identifier: GPL-3.0-or-later
+ */
+
+// icons
+p.teaser-link,
+span.teaser-link,
+a {
+  &.internal-link,
+  &.internal-link-new,
+  &.external-link,
+  &.external-link-new,
+  &.email,
+  &.phone,
+  &.audio,
+  &.video,
+  &.download,
+  &.glossary,
+  &.public,
+  &.legal,
+  &.press,
+  &.gallery,
+  &.chart {
+    color: var(--bs-secondary);
+    text-decoration: none;
+
+    .icon {
+      display: inline-block;
+      height: 22px;
+      margin-right: 8px;
+      position: relative;
+      top: 3px;
+      width: 22px;
+
+      &::after {
+        background-color: var(--bs-secondary);
+        content: "";
+        display: block;
+        height: 22px;
+        left: 0;
+        mask-position: center;
+        mask-repeat: no-repeat;
+        mask-size: 22px;
+        position: absolute;
+        top: 0;
+        width: 22px;
+
+        .stage-bg-dark &,
+        .grid-light & {
+          background-color: var(--bs-white);
+        }
+
+        @media (forced-colors: active) {
+          background-size: 22px;
+          mask: none !important;
+        }
+      }
+    }
+
+    li & {
+      display: inline-block;
+    }
+
+    &:hover,
+    &:focus,
+    &:active {
+      text-decoration: underline;
+    }
+  }
+
+  &.press,
+  &.internal-link,
+  &.internal-link-new {
+    .icon {
+      &::after {
+        mask-image: url("../Images/Icons/icon-internal.svg");
+
+        @media (forced-colors: active) {
+          background-image: url("../Images/Icons/icon-internal.svg");
+        }
+      }
+    }
+  }
+
+  &.external-link,
+  &.external-link-new {
+    .icon {
+      &::after {
+        mask-image: url("../Images/Icons/icon-external.svg");
+
+        @media (forced-colors: active) {
+          background-image: url("../Images/Icons/icon-external.svg");
+        }
+      }
+    }
+  }
+
+  &.download {
+    .icon {
+      &::after {
+        mask-image: url("../Images/Icons/icon-download.svg");
+
+        @media (forced-colors: active) {
+          background-image: url("../Images/Icons/icon-download.svg");
+        }
+      }
+
+      .ce-uploads & {
+        float: left;
+        top: 6px;
+      }
+    }
+  }
+
+  &.email {
+    .icon {
+      &::after {
+        mask-image: url("../Images/Icons/icon-email.svg");
+
+        @media (forced-colors: active) {
+          background-image: url("../Images/Icons/icon-email.svg");
+        }
+      }
+    }
+  }
+
+  &.phone {
+    .icon {
+      &::after {
+        mask-image: url("../Images/Icons/icon-phone.svg");
+
+        @media (forced-colors: active) {
+          background-image: url("../Images/Icons/icon-phone.svg");
+        }
+      }
+    }
+  }
+
+  &.audio {
+    .icon {
+      &::after {
+        mask-image: url("../Images/Icons/icon-audio.svg");
+
+        @media (forced-colors: active) {
+          background-image: url("../Images/Icons/icon-audio.svg");
+        }
+      }
+    }
+  }
+
+  &.video {
+    .icon {
+      &::after {
+        mask-image: url("../Images/Icons/icon-play.svg");
+
+        @media (forced-colors: active) {
+          background-image: url("../Images/Icons/icon-play.svg");
+        }
+      }
+    }
+  }
+
+  &.glossary {
+    .icon {
+      &::after {
+        mask-image: url("../Images/Icons/icon-glossary.svg");
+
+        @media (forced-colors: active) {
+          background-image: url("../Images/Icons/icon-glossary.svg");
+        }
+      }
+    }
+  }
+
+  &.public {
+    .icon {
+      &::after {
+        mask-image: url("../Images/Icons/icon-public.svg");
+
+        @media (forced-colors: active) {
+          background-image: url("../Images/Icons/icon-public.svg");
+        }
+      }
+    }
+  }
+
+  &.legal {
+    .icon {
+      &::after {
+        mask-image: url("../Images/Icons/icon-law.svg");
+
+        @media (forced-colors: active) {
+          background-image: url("../Images/Icons/icon-law.svg");
+        }
+      }
+    }
+  }
+
+  &.gallery {
+    .icon {
+      &::after {
+        mask-image: url("../Images/Icons/icon-gallery.svg");
+
+        @media (forced-colors: active) {
+          background-image: url("../Images/Icons/icon-gallery.svg");
+        }
+      }
+    }
+  }
+
+  &.chart {
+    .icon {
+      &::after {
+        mask-image: url("../Images/Icons/icon-chart.svg");
+
+        @media (forced-colors: active) {
+          background-image: url("../Images/Icons/icon-chart.svg");
+        }
+      }
+    }
+  }
+
+  .modal-body p &,
+  .ce-bodytext p & {
+    &:not(.btn) {
+      text-decoration: underline;
+    }
+  }
+
+  .ce-bodytext ul &,
+  .ce-bodytext ol & {
+    &:not(.btn) {
+      text-decoration: none;
+    }
+  }
+}
+
+.language-menu .nav-link,
+.metanav .nav-link {
+  position: relative;
+}
+
+.metanav {
+  .nav-link {
+    &.meta-94,
+    &.meta-95 {
+      padding-right: 42px;
+      position: relative;
+
+      &::after {
+        background-color: var(--bs-dark);
+        content: "";
+        display: inline-block;
+        height: 40px;
+        mask-position: 0 6px;
+        mask-repeat: no-repeat;
+        mask-size: 40px;
+        position: absolute;
+        right: 0;
+        top: 0;
+        width: 40px;
+
+        @media (forced-colors: active) {
+          background-position: center;
+          background-repeat: no-repeat;
+          background-size: 40px;
+          mask: none !important;
+        }
+      }
+    }
+
+    &.meta-94 {
+      &::after {
+        mask-image: url("../Images/Icons/icon-sign-language.svg");
+
+        @media (forced-colors: active) {
+          background-image: url("../Images/Icons/icon-sign-language.svg");
+        }
+      }
+    }
+
+    &.meta-95 {
+      &::after {
+        mask-image: url("../Images/Icons/icon-simple-language.svg");
+
+        @media (forced-colors: active) {
+          background-image: url("../Images/Icons/icon-simple-language.svg");
+        }
+      }
+    }
+  }
+}
+
+.dropdown-custom {
+  .show {
+    &::after {
+      transform: rotate(180deg);
+    }
+  }
+}
+
+.accordion-overwrite {
+  .accordion-button::after {
+    background-image: url("../Images/Icons/icon-chevron-down-accordion.svg");
+  }
+}

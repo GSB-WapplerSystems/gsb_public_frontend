@@ -1,0 +1,183 @@
+/*
+ * SPDX-FileCopyrightText: 2025 Bundesrepublik Deutschland, vertreten durch das BMI/ITZBund
+ *
+ * SPDX-License-Identifier: GPL-3.0-or-later
+ */
+
+// headlines
+
+h1,
+.h1 {
+  font-weight: 400;
+
+  &#headerMain {
+    .list-group {
+      justify-content: center;
+    }
+
+    .date {
+      text-align: center;
+    }
+
+    &.ce-headline-center {
+      + .date-wrapper {
+        .date {
+          text-align: center;
+        }
+
+        .list-group {
+          justify-content: center;
+        }
+      }
+    }
+
+    &.ce-headline-left {
+      + .date-wrapper {
+        .date {
+          text-align: left;
+        }
+
+        .list-group {
+          justify-content: flex-start;
+        }
+      }
+    }
+
+    &.ce-headline-right {
+      + .date-wrapper {
+        .date {
+          text-align: right;
+        }
+
+        .list-group {
+          justify-content: flex-end;
+        }
+      }
+    }
+  }
+}
+
+h1,
+.h1,
+h2,
+.h2,
+h3,
+.h3,
+h4,
+.h4,
+h5,
+.h5,
+h6,
+.h6 {
+  hyphens: auto;
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+
+  a {
+    span {
+      background-clip: content-box, border-box;
+      background-image: linear-gradient(0deg, var(--bs-focus-ring-color) 30%, transparent 0);
+      background-repeat: no-repeat;
+      background-size: 0 100%;
+      border-bottom-right-radius: 12px;
+      display: inline;
+      transition: background-size .4s ease;
+    }
+
+    &:hover,
+    &:focus,
+    &:active {
+      span {
+        background-size: 100% 100%;
+      }
+    }
+  }
+
+  .container-wrapper > .header-content > &,
+  .container-wrapper > .container > .header-content > & {
+    @include font-size(32px);
+    font-weight: 500;
+    margin-bottom: 48px;
+
+    span {
+      background-clip: content-box, border-box;
+      background-image: linear-gradient(0deg, var(--bs-focus-ring-color) 30%, transparent 0);
+      background-repeat: no-repeat;
+      background-size: 100% 100%;
+      border-bottom-right-radius: 12px;
+      display: inline;
+      transition: background-size .4s ease;
+    }
+  }
+}
+
+.subheader,
+.lead {
+  font-family: var(--bs-font-serif);
+  font-style: italic;
+  margin-bottom: 32px;
+}
+
+.date {
+  color: var(--bs-dark);
+  font-size: 16px !important;
+  font-weight: 400;
+  margin-bottom: 16px;
+
+  &-text {
+    &::before {
+      background-color: var(--bs-dark);
+      content: '';
+      display: inline-block;
+      height: 16px;
+      margin-right: 4px;
+      mask: url("../Images/Icons/icon-clock.svg") no-repeat center center;
+      mask-size: 16px;
+      position: relative;
+      top: 2px;
+      width: 16px;
+
+      .stage-bg-dark &,
+      .grid-light & {
+        background-color: var(--bs-white);
+      }
+
+      @media (forced-colors: active) {
+        background: url("../Images/Icons/icon-clock.svg") no-repeat center center;
+        mask: none !important;
+      }
+    }
+  }
+}
+
+.kicker {
+  span {
+    background: var(--bs-quaternary);
+    border-radius: 0;
+    color: var(--bs-black);
+    display: inline-block;
+    font-size: 16px !important;
+    font-weight: 500 !important;
+    line-height: 1;
+    margin-bottom: 0;
+    padding: 4px 16px 3px;
+    text-transform: uppercase;
+  }
+
+  .stage-content & {
+    margin-bottom: 16px;
+  }
+}
+
+span.kicker {
+  background: var(--bs-quaternary);
+  border-radius: 0;
+  color: var(--bs-black);
+  display: inline-block;
+  font-size: 16px !important;
+  font-weight: 500 !important;
+  line-height: 1;
+  margin-bottom: 0;
+  padding: 4px 16px 3px;
+  text-transform: uppercase;
+}

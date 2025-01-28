@@ -1,0 +1,694 @@
+/*
+ * SPDX-FileCopyrightText: 2025 Bundesrepublik Deutschland, vertreten durch das BMI/ITZBund
+ *
+ * SPDX-License-Identifier: GPL-3.0-or-later
+ */
+
+// mainnav desktop
+#nav-desktop {
+  max-width: 100%;
+}
+
+.mainnav-desktop {
+  margin: 0;
+  padding: 16px 16px 0;
+
+  .sticky & {
+    padding: 0 16px;
+  }
+
+  &-item {
+    &:last-child {
+      .first-nav {
+        margin-right: 0;
+      }
+    }
+
+    .sticky & {
+      margin-top: -35px;
+    }
+  }
+
+  .main-menu-desktop {
+    background-color: transparent;
+    border: 0;
+    height: 80vh !important;
+    margin-top: 11px;
+    padding: 0;
+    width: 100%;
+
+    button,
+    a {
+      color: var(--bs-secondary);
+      position: relative;
+      white-space: normal;
+
+      &::before {
+        border-bottom: 2px solid var(--bs-secondary);
+        bottom: -2px;
+        content: '';
+        display: block;
+        height: 0;
+        left: 0;
+        opacity: .1;
+        position: absolute;
+        width: 100%;
+      }
+
+      &.btn-close {
+        margin-left: auto;
+      }
+    }
+
+    .container {
+      background-color: transparent;
+      position: relative;
+
+      .btn-close {
+        background: none;
+
+        &::before {
+          background: var(--bs-secondary);
+          border-radius: 50%;
+          bottom: 0;
+          height: 40px;
+          mask-image: url("../Images/Icons/icon-close.svg");
+          mask-position: center;
+          mask-repeat: no-repeat;
+          mask-size: 40px;
+          opacity: 1;
+          width: 40px;
+
+          @media (forced-colors: active) {
+            background-color: transparent;
+            background-image: url("../Images/Icons/icon-close.svg");
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: 40px;
+            mask: none !important;
+          }
+        }
+      }
+
+      > li.shortcut:first-child {
+        position: absolute;
+        top: -88px;
+        width: calc(100% - 64px);
+
+        @include font-size(32px);
+
+        button,
+        a {
+          font-weight: 400;
+          text-decoration: none !important;
+
+          span {
+            background-clip: content-box, border-box;
+            background-image: linear-gradient(0deg, var(--bs-focus-ring-color) 30%, transparent 0);
+            background-repeat: no-repeat;
+            background-size: 0 100%;
+            border-bottom-right-radius: 12px;
+            display: inline-block;
+            margin-right: 50px;
+            position: relative;
+            transition: background-size .4s ease;
+
+            &::before {
+              background-color: var(--bs-secondary);
+              bottom: 0;
+              content: "";
+              display: inline-block;
+              height: 40px;
+              mask-image: url("../Images/Icons/icon-internal-tall.svg");
+              mask-position: center;
+              mask-repeat: no-repeat;
+              mask-size: 40px;
+              position: absolute;
+              right: -42px;
+              transition: right .4s ease-in-out;
+              width: 40px;
+
+              @media (forced-colors: active) {
+                background-color: transparent;
+                background-image: url("../Images/Icons/icon-internal-tall.svg");
+                background-position: center;
+                background-repeat: no-repeat;
+                background-size: 40px;
+                mask: none !important;
+              }
+            }
+          }
+
+          &::before {
+            width: calc(100% + 40px);
+          }
+
+          &:hover,
+          &:focus,
+          &:active {
+            span {
+              background-size: 100% 100%;
+
+              &::before {
+                right: -50px;
+              }
+            }
+          }
+
+          &.act {
+            &::before {
+              background-color: var(--bs-secondary);
+            }
+          }
+        }
+      }
+
+      li {
+        width: 33.3333%;
+
+        @include font-size(22px);
+
+        button,
+        a {
+          background-color: transparent;
+          outline-offset: -3px !important;
+          padding: 18px 40px;
+
+          &:hover,
+          &:focus,
+          &:active {
+            background-color: rgb(34 34 34 / 2%) !important;
+          }
+
+          &[data-bs-toggle="collapse"] {
+            padding-right: 30px !important;
+            position: relative;
+
+            + ul > li.shortcut:first-child > a {
+              font-weight: 500;
+              padding: 18px 40px;
+              position: relative;
+
+              &::after {
+                background-color: var(--bs-secondary);
+                content: "";
+                display: block;
+                height: 40px;
+                mask-image: url("../Images/Icons/icon-internal-tall.svg");
+                mask-position: center;
+                mask-repeat: no-repeat;
+                mask-size: 40px;
+                position: absolute;
+                right: 0;
+                top: 13px;
+                width: 40px;
+
+                @media (forced-colors: active) {
+                  background-image: url("../Images/Icons/icon-internal-tall.svg");
+                  background-position: center;
+                  background-repeat: no-repeat;
+                  background-size: 40px 40px;
+                  mask: none !important;
+                }
+              }
+            }
+
+            &::after {
+              background-color: var(--bs-secondary);
+              content: '';
+              height: 24px;
+              mask-image: url("../Images/Icons/icon-chevron-left.svg");
+              mask-position: center;
+              mask-repeat: no-repeat;
+              mask-size: 24px;
+              position: absolute;
+              right: 8px;
+              top: 33%;
+              transition: transform .1s ease-in-out;
+              width: 24px;
+
+              @media (forced-colors: active) {
+                background-image: url("../Images/Icons/icon-chevron-left.svg");
+                background-position: center;
+                background-repeat: no-repeat;
+                background-size: 24px;
+                mask: none !important;
+              }
+            }
+
+            &.collapsed {
+              &::after {
+                transform: rotate(180deg);
+                transition: transform .1s ease-in-out;
+              }
+            }
+
+            &[aria-expanded="true"],
+            &.act.hassub {
+              font-weight: 500;
+
+              &::before {
+                background-color: var(--bs-secondary) !important;
+                height: 2px !important;
+              }
+            }
+          }
+        }
+
+        ul {
+          background-image: linear-gradient(to top, transparent 0%, var(--bs-secondary) 1000%);
+          height: 70vh !important;
+          left: 33.7%;
+          position: absolute;
+          top: 0;
+          transition: none !important;
+          width: 33.6%;
+
+          li {
+            width: 100%;
+
+            button,
+            a {
+              background-color: transparent;
+              padding: 20px 40px;
+              width: 99.8%;
+
+              &:hover,
+              &:focus,
+              &:active {
+                background-color: rgb(34 34 34 / 5%) !important;
+              }
+            }
+
+            ul {
+              background-image: linear-gradient(to top, transparent 0%, var(--bs-secondary) 500%);
+              height: 70vh !important;
+              left: 100%;
+              top: 0;
+              width: calc(100% - 23px);
+
+              li {
+                button,
+                a {
+                  background-color: transparent;
+
+                  &:hover,
+                  &:focus,
+                  &:active {
+                    background-color: rgb(34 34 34 / 8%) !important;
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+
+  .first-nav {
+    background-color: transparent;
+    border: 0 none;
+    color: var(--bs-secondary);
+    display: block;
+    font-size: 14px;
+    font-weight: 700;
+    margin-bottom: 0;
+    outline-offset: -2px;
+    padding: 4px 8px;
+    position: relative;
+    text-transform: uppercase;
+    top: 0;
+
+    @include media-breakpoint-up(xl) {
+      font-size: 17px;
+      font-weight: 500;
+    }
+
+    @include media-breakpoint-up(xxl) {
+      font-size: 18px;
+    }
+
+    &[aria-expanded="true"],
+    &.act,
+    &:hover,
+    &:focus,
+    &:active {
+      text-decoration: underline 5px var(--bs-secondary);
+      text-underline-offset: -2px;
+      text-underline-position: under;
+    }
+  }
+
+  .container li a.current,
+  .container li button.current,
+  .container li ul li a.current,
+  .container li ul li button.current,
+  .container li ul li ul li a.current,
+  .container li ul li ul li button.current {
+    font-weight: 500;
+    text-decoration: underline;
+
+    &::before {
+      background-color: var(--bs-secondary) !important;
+      height: 2px !important;
+    }
+  }
+
+  .container li:not(.shortcut) a.act,
+  .container li:not(.shortcut) button.act {
+    background-color: rgb(34 34 34 / 5%) !important;
+    text-decoration: underline;
+  }
+
+  .container li ul li:not(.shortcut) a.act,
+  .container li ul li:not(.shortcut) button.act {
+    background-color: rgb(34 34 34 / 5%) !important;
+    text-decoration: underline;
+  }
+
+  .container li ul li ul li:not(.shortcut) a.act,
+  .container li ul li ul li:not(.shortcut) button.act {
+    background-color: rgb(34 34 34 / 5%) !important;
+    text-decoration: underline;
+  }
+
+  .container li:not(.shortcut) button.act {
+    margin-top: 2px;
+  }
+
+  .container li ul li:not(.shortcut) button.act {
+    margin-top: 2px;
+  }
+
+  .container li ul li ul li:not(.shortcut) button.act {
+    margin-top: 2px;
+  }
+}
+
+// mainnav
+
+.navbar {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  justify-content: center;
+  padding: 0;
+}
+
+.navbar .container {
+  display: block;
+  width: 100%;
+}
+
+.navbar-collapse {
+  height: auto !important;
+  left: 0;
+  opacity: 0;
+  padding: 0;
+  position: absolute;
+  top: 0;
+  transition: opacity .1s ease-in-out;
+  width: 100%;
+  z-index: 1;
+
+  &.collapsing {
+    opacity: 0;
+    overflow: visible;
+    z-index: 1;
+  }
+
+  &.show {
+    opacity: 1;
+  }
+}
+
+.navbar-wrapper {
+  position: relative;
+}
+
+.main-nav-wrapper {
+  padding: 32px 0;
+  position: relative;
+  z-index: 1;
+
+  @include media-breakpoint-up(lg) {
+    padding: 64px 0 79px;
+  }
+
+  > .container {
+    padding: 0 16px;
+  }
+}
+
+.main-menu {
+  align-items: flex-start !important;
+
+  &-layer {
+    position: static;
+
+    > .dropdown-menu {
+      border: 0 none;
+      border-radius: 0;
+      margin: 16px 0 0;
+      padding: 0;
+      right: 0;
+      top: 101%;
+    }
+  }
+
+  button,
+  a[role="button"] {
+    background-color: var(--bs-secondary);
+    padding-right: 30px !important;
+    position: relative;
+
+    + ul > li.shortcut > a.sub,
+    + ul > li.shortcut > button.sub {
+      font-weight: 500;
+      position: relative;
+
+      &::after {
+        background-color: var(--bs-secondary);
+        content: "";
+        display: block;
+        height: 100%;
+        mask-image: url("../Images/Icons/icon-internal.svg");
+        mask-position: center;
+        mask-repeat: no-repeat;
+        mask-size: 24px;
+        position: absolute;
+        right: 8px;
+        top: 0;
+        width: 24px;
+
+        @media (forced-colors: active) {
+          background-color: transparent;
+          background-image: url("../Images/Icons/icon-internal.svg");
+          background-position: center;
+          background-repeat: no-repeat;
+          background-size: 24px;
+          mask: none !important;
+        }
+      }
+    }
+
+    &::after {
+      background-color: var(--bs-secondary);
+      content: '';
+      height: 24px;
+      mask-image: url("../Images/Icons/icon-chevron-up.svg");
+      mask-position: center;
+      mask-repeat: no-repeat;
+      mask-size: 24px;
+      position: absolute;
+      right: 8px;
+      transition: transform .1s ease-in-out;
+      width: 24px;
+
+      @media (forced-colors: active) {
+        background-color: transparent;
+        background-image: url("../Images/Icons/icon-chevron-up.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: 24px;
+        mask: none !important;
+      }
+    }
+
+    &.collapsed {
+      &::after {
+        transform: rotate(180deg);
+        transition: transform .1s ease-in-out;
+      }
+    }
+  }
+
+  .first-child {
+    @include font-size(18px);
+    background-color: transparent;
+    color: var(--bs-secondary);
+    display: block;
+    font-weight: 500;
+    margin-bottom: 0;
+    outline-offset: -2px;
+    padding: 16px 0;
+    position: relative;
+    text-transform: uppercase;
+
+    &:hover,
+    &:focus,
+    &:active {
+      color: var(--bs-secondary);
+      text-decoration: underline;
+    }
+  }
+
+  li {
+    min-width: 100%;
+    position: relative;
+    z-index: 2;
+
+    @include media-breakpoint-up(lg) {
+      min-width: 50%;
+    }
+
+    @include media-breakpoint-up(xl) {
+      min-width: 25%;
+    }
+
+    button,
+    a {
+      &::before {
+        background-color: var(--bs-secondary);
+        bottom: 0;
+        content: '';
+        display: block;
+        height: 1px;
+        left: 0;
+        opacity: .1;
+        position: absolute;
+        width: 100%;
+      }
+
+      &[aria-expanded="true"],
+      &.act.hassub {
+        font-weight: 500;
+
+        &::before {
+          background-color: var(--bs-secondary) !important;
+          height: 2px !important;
+        }
+      }
+    }
+  }
+
+  ul {
+    li {
+      button,
+      a {
+        background-color: transparent !important;
+        padding-left: 2px;
+      }
+    }
+
+    ul {
+      position: relative;
+
+      &::after {
+        background-color: var(--bs-secondary);
+        content: '';
+        display: block;
+        height: 100%;
+        opacity: .05;
+        position: absolute;
+        top: 0;
+        width: 100%;
+        z-index: 0;
+      }
+
+      li {
+        button,
+        a {
+          padding-left: 16px;
+        }
+
+        ul {
+          &::after {
+            z-index: 1;
+          }
+
+          li {
+            button,
+            a {
+              padding-left: 24px;
+
+              &::before {
+                height: 1px !important;
+                opacity: .2;
+              }
+            }
+
+            ul {
+              li {
+                button,
+                a {
+                  padding-left: 32px;
+                }
+
+                ul {
+                  li {
+                    a {
+                      padding-left: 48px;
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+
+  .sub {
+    color: var(--bs-secondary);
+    display: block;
+    font-size: 18px;
+    font-weight: 400;
+    margin-bottom: 0;
+    outline-offset: -2px;
+    padding-bottom: 16px;
+    padding-top: 16px;
+    position: relative;
+    text-decoration: none;
+    white-space: normal;
+    width: 100%;
+
+    + .btn-open {
+      top: 0;
+    }
+
+    &:hover,
+    &:focus,
+    &:active {
+      background-color: transparent;
+      text-decoration: underline;
+    }
+  }
+
+  .act {
+    color: var(--bs-secondary);
+    text-decoration: underline;
+  }
+
+  .current {
+    font-weight: 500;
+    text-decoration: underline;
+
+    &::before {
+      background-color: var(--bs-secondary) !important;
+      height: 2px !important;
+    }
+  }
+}

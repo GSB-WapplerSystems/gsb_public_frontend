@@ -1,0 +1,324 @@
+/*
+ * SPDX-FileCopyrightText: 2025 Bundesrepublik Deutschland, vertreten durch das BMI/ITZBund
+ *
+ * SPDX-License-Identifier: GPL-3.0-or-later
+ */
+
+.frame-type-video,
+.frame-type-audio {
+  .player {
+    margin-bottom: 30px;
+  }
+
+  audio,
+  video {
+    height: auto;
+    width: 100%;
+  }
+
+  .audio,
+  .video {
+    .mejs__controls {
+      background: initial;
+      background-color: $blue-100 !important;
+      z-index: 1 !important;
+    }
+  }
+
+  .video {
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    position: relative;
+
+    .mejs__container,
+    .mejs__overlay,
+    iframe {
+      height: 100%;
+      left: 0;
+      position: absolute;
+      top: 0;
+      width: 100%;
+    }
+
+    .mejs__overlay {
+      align-items: flex-end;
+      justify-content: flex-start;
+    }
+  }
+
+  .audio {
+    margin-bottom: 32px;
+  }
+
+  .dsgvo {
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100%;
+    position: absolute;
+    text-align: center;
+    width: 100%;
+
+    .audio-start,
+    .video-start {
+      background-color: var(--bs-white);
+      border: 2px solid var(--bs-secondary);
+      border-radius: 50%;
+      height: 120px;
+      margin-bottom: 8px;
+      opacity: .9;
+      padding: 0;
+      position: relative;
+      width: 120px;
+
+      &::after {
+        background-color: var(--bs-secondary);
+        content: "";
+        display: block;
+        height: 120px;
+        mask-image: url("../Images/Icons/icon-video.svg");
+        mask-position: 27px 24px;
+        mask-repeat: no-repeat;
+        mask-size: 64px;
+        width: 120px;
+      }
+
+      &:hover,
+      &:focus,
+      &:active {
+        opacity: 1;
+      }
+
+      @media (forced-colors: active) {
+        background-image: url("../Images/Icons/icon-video.svg");
+        background-position: 27px 24px;
+        background-repeat: no-repeat;
+        background-size: 64px;
+      }
+
+      @include media-breakpoint-down(sm) {
+        height: 60px;
+        margin: auto auto 10px;
+        width: 60px;
+
+        &::after {
+          height: 60px;
+          margin: -2px 0 0 -1px;
+          mask-position: center;
+          mask-size: 32px;
+          width: 60px;
+        }
+      }
+    }
+
+    &-text {
+      align-items: center;
+      color: var(--bs-quaternary);
+      display: flex;
+      flex-flow: column;
+      height: 100%;
+      justify-content: center;
+      padding: 10px;
+      position: absolute;
+      width: 100%;
+
+      @include media-breakpoint-up(md) {
+        padding: 20px;
+      }
+
+      @include media-breakpoint-up(lg) {
+        padding: 40px;
+      }
+
+      h3 {
+        color: var(--bs-black) !important;
+        font-size: 18px !important;
+        margin: 0 !important;
+        max-width: 100%;
+        padding: 0 !important;
+
+        @include media-breakpoint-up(lg) {
+          font-size: 20px !important;
+        }
+
+        &::after {
+          display: none !important;
+        }
+      }
+
+      p {
+        background-color: $white;
+        border: 2px solid var(--bs-secondary);
+        color: var(--bs-black) !important;
+        font-size: 12px !important;
+        font-weight: 400;
+        hyphens: auto;
+        line-height: 1.6;
+        margin-bottom: 0;
+        max-width: 100%;
+        overflow-wrap: break-word;
+        overflow-y: scroll;
+        padding: 8px;
+        word-wrap: break-word;
+
+        @include media-breakpoint-up(sm) {
+          font-size: 15px !important;
+          font-weight: 400;
+        }
+
+        @include media-breakpoint-up(md) {
+          font-size: 15px !important;
+          max-width: 90%;
+        }
+
+        @include media-breakpoint-up(lg) {
+          font-size: 16px !important;
+          max-width: 80%;
+        }
+
+        a {
+          color: var(--bs-secondary) !important;
+          display: inline;
+          font-size: 12px !important;
+          font-weight: 400;
+          outline-color: var(--bs-secondary) !important;
+
+          @include media-breakpoint-up(sm) {
+            font-size: 15px !important;
+          }
+
+          @include media-breakpoint-up(lg) {
+            font-size: 16px !important;
+          }
+
+          &.external-link {
+            text-decoration: underline;
+
+            &::before {
+              left: 2px;
+              top: 1px;
+              width: 14px;
+            }
+          }
+        }
+      }
+    }
+  }
+
+  .mejs__horizontal-volume-total {
+    background: $white;
+    border-color: var(--bs-secondary);
+  }
+
+  .mejs__captions-text,
+  .mejs__captions-text * {
+    background: var(--bs-secondary);
+    box-shadow: 0 0 0 var(--bs-secondary);
+    display: inline-block;
+    padding: 5px;
+  }
+
+  .mejs__horizontal-volume-current {
+    background: var(--bs-secondary);
+    border-right-color: $white;
+  }
+
+  .mejs__time,
+  .mejs__button > button {
+    color: var(--bs-secondary);
+  }
+
+  .mejs__time-current,
+  .mejs__time-handle-content {
+    background: var(--bs-secondary);
+  }
+
+  .mejs__captions-selector-label,
+  .mejs__chapters-selector-label {
+    font-size: 11px;
+    font-weight: 700;
+  }
+
+  .mejs__captions-selected,
+  .mejs__chapters-selected {
+    text-decoration: underline;
+  }
+
+  .mejs__captions-position {
+    bottom: 40px;
+  }
+
+  .mejs__captions-position-hover {
+    bottom: 45px;
+  }
+
+  .mejs__icon-overlay-play,
+  #icon-overlay-play--arrow,
+  .icon-captions-bg {
+    fill: var(--bs-secondary);
+  }
+
+  .mejs__overlay-button {
+    background-color: $white;
+    border: 2px solid var(--bs-secondary);
+    border-radius: 50%;
+    height: 120px;
+    margin-bottom: 50px;
+    margin-left: 10px;
+    padding: 0;
+    width: 120px;
+
+    &:hover,
+    &:focus,
+    &:active {
+      border: 2px solid var(--bs-secondary);
+    }
+
+    svg {
+      border-radius: 50%;
+      height: 100%;
+      margin-top: 0;
+      opacity: .75;
+      padding: 25px;
+      width: 100%;
+    }
+  }
+
+  .mejs__horizontal-volume-slider,
+  .mejs__button > button {
+    &:hover,
+    &:focus,
+    &:active {
+      outline-color: var(--bs-secondary) !important;
+    }
+  }
+
+  .youtube-wrapper {
+    margin-bottom: 30px;
+  }
+
+  .player,
+  .youtube-player {
+    max-width: 100%;
+    width: 100%;
+  }
+
+  .mejs__overlay-loading {
+    margin: auto;
+  }
+
+  .mejs__captions-enabled {
+    button:not(:disabled),
+    [type="button"]:not(:disabled) {
+      outline: 1px solid var(--bs-secondary) !important;
+      outline-offset: 2px;
+    }
+  }
+}
+
+.mejs__container-fullscreen {
+  inset: 0 !important;
+  overflow: hidden !important;
+  position: fixed !important;
+  z-index: 2000 !important;
+}

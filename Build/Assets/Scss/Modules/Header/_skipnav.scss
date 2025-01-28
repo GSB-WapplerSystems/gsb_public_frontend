@@ -1,0 +1,43 @@
+/*
+ * SPDX-FileCopyrightText: 2025 Bundesrepublik Deutschland, vertreten durch das BMI/ITZBund
+ *
+ * SPDX-License-Identifier: GPL-3.0-or-later
+ */
+
+// skipnav
+
+.skipnav {
+  left: 0;
+  list-style: none;
+  margin: 0 auto;
+  max-width: 100%;
+  position: absolute;
+  right: 0;
+  top: -100px;
+  width: 300px;
+
+  a {
+    background-color: var(--bs-primary);
+    border: 1px solid var(--bs-primary);
+    color: var(--bs-body-bg);
+    font-weight: 400;
+    opacity: 0;
+    padding: 10px 5px;
+    position: absolute;
+    text-align: center;
+    top: -1000px;
+    transition: top .2s ease-in-out;
+    width: 100%;
+    z-index: 10000;
+
+    &:focus {
+      opacity: 1;
+      text-decoration: underline;
+      top: 105px;
+    }
+  }
+
+  .active-nav-body & {
+    display: none;
+  }
+}
