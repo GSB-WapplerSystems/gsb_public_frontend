@@ -31,7 +31,7 @@
 		"eslint-formatter-junit": "8.40.0",
 		"eslint-webpack-plugin": "4.2.0",
 		"fast-glob": "3.3.3",
-		"globals": "15.14.0",
+		"globals": "15.15.0",
 		"mini-css-extract-plugin": "2.9.2",
 		"path": "0.12.7",
 		"postcss": "8.5.2",
