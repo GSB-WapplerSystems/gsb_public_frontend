@@ -21,7 +21,7 @@
 				"css-loader": "7.1.2",
 				"eslint": "9.24.0",
 				"eslint-formatter-junit": "8.40.0",
-				"eslint-webpack-plugin": "5.0.0",
+				"eslint-webpack-plugin": "5.0.1",
 				"fast-glob": "3.3.3",
 				"globals": "15.15.0",
 				"mini-css-extract-plugin": "2.9.2",
@@ -3396,9 +3396,9 @@
 			}
 		},
 		"node_modules/eslint-webpack-plugin": {
-			"version": "5.0.0",
-			"resolved": "https://registry.npmjs.org/eslint-webpack-plugin/-/eslint-webpack-plugin-5.0.0.tgz",
-			"integrity": "sha512-iDhXf2r55KO1UhMfpus8oGp93wdNF+934q5kEkwa7qn3BH9f51QEC11xQidt+8jfqRnEYYZa2/8lhac7U/vqWw==",
+			"version": "5.0.1",
+			"resolved": "https://registry.npmjs.org/eslint-webpack-plugin/-/eslint-webpack-plugin-5.0.1.tgz",
+			"integrity": "sha512-Ur100Vi+z0uP7j4Z8Ccah0pXmNHhl3f7P2hCYZj3mZCOSc33G5c1R/vZ4KCapwWikPgRyD4dkangx6JW3KaVFQ==",
 			"dev": true,
 			"license": "MIT",
 			"dependencies": {
@@ -6409,52 +6409,6 @@
 			},
 			"peerDependencies": {
 				"stylelint": "^16.18.0"
-			}
-		},
-		"node_modules/stylelint-config-standard/node_modules/stylelint-config-recommended": {
-			"version": "16.0.0",
-			"resolved": "https://registry.npmjs.org/stylelint-config-recommended/-/stylelint-config-recommended-16.0.0.tgz",
-			"integrity": "sha512-4RSmPjQegF34wNcK1e1O3Uz91HN8P1aFdFzio90wNK9mjgAI19u5vsU868cVZboKzCaa5XbpvtTzAAGQAxpcXA==",
-			"dev": true,
-			"funding": [
-				{
-					"type": "opencollective",
-					"url": "https://opencollective.com/stylelint"
-				},
-				{
-					"type": "github",
-					"url": "https://github.com/sponsors/stylelint"
-				}
-			],
-			"license": "MIT",
-			"engines": {
-				"node": ">=18.12.0"
-			},
-			"peerDependencies": {
-				"stylelint": "^16.16.0"
-			}
-		},
-		"node_modules/stylelint-config-standard/node_modules/stylelint-config-recommended": {
-			"version": "15.0.0",
-			"resolved": "https://registry.npmjs.org/stylelint-config-recommended/-/stylelint-config-recommended-15.0.0.tgz",
-			"integrity": "sha512-9LejMFsat7L+NXttdHdTq94byn25TD+82bzGRiV1Pgasl99pWnwipXS5DguTpp3nP1XjvLXVnEJIuYBfsRjRkA==",
-			"dev": true,
-			"funding": [
-				{
-					"type": "opencollective",
-					"url": "https://opencollective.com/stylelint"
-				},
-				{
-					"type": "github",
-					"url": "https://github.com/sponsors/stylelint"
-				}
-			],
-			"license": "MIT",
-			"engines": {
-				"node": ">=18.12.0"
-			},
-			"peerDependencies": {
-				"stylelint": "^16.13.0"
 			}
 		},
 		"node_modules/stylelint-order": {
