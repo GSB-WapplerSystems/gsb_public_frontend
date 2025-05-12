@@ -23,7 +23,8 @@
 		}
 	],
 	"require": {
-		"itzbund/gsb-core": "^3.0@rc || dev-main"
+		"itzbund/gsb-core": "^3.0@rc || dev-main",
+		"typo3/cms-install": "^12.4"
 	},
 	"require-dev": {
 		"captainhook/captainhook-phar": "^5.21",

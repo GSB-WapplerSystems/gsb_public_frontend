@@ -1,3 +1,4 @@
 <?xml version="1.0"?>
 <phpmd-baseline>
+  <violation rule="PHPMD\Rule\CleanCode\StaticAccess" file="Classes/Upgrades/Service/ConfigurationTemplateService.php"/>
 </phpmd-baseline>
