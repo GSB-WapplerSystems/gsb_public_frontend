@@ -20,7 +20,7 @@ declare(strict_types=1);
   * LICENSE file that was distributed with this source code.
   */
 
-namespace ITZBund\GsbFrontend\EventListener;
+namespace ITZBund\GsbPublicFrontend\EventListener;
 
 use ITZBund\GsbCore\Event\GetTrademarkLogoEvent;
 use ITZBund\GsbCore\Event\GetTrademarkTextEvent;
