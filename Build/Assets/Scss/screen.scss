@@ -1,5 +1,5 @@
 /*
- * SPDX-FileCopyrightText: 2024 Bundesrepublik Deutschland, vertreten durch das BMI/ITZBund
+ * SPDX-FileCopyrightText: 2025 Bundesrepublik Deutschland, vertreten durch das BMI/ITZBund
  *
  * SPDX-License-Identifier: GPL-3.0-or-later
  */
@@ -9,6 +9,8 @@
 // Configuration
 // Mixins
 @import "Mixins/mixins";
+// Base
+@import "Base/fonts";
 // Configuration
 @import "~bootstrap/scss/functions";
 @import "Base/Bootstrap/custom-variables";
@@ -80,6 +82,7 @@
 @import "Modules/sticky";
 @import "Modules/teaser";
 @import "Modules/gallery";
+@import "Modules/glossary";
 @import "Modules/singleteaser";
 @import "Modules/article";
 @import "Modules/accordion";

@@ -4,16 +4,21 @@
 
 // scrollIntoView and open for accordion elements chosen by url hash
 function scrollIntoViewAccordion() {
-  if (window.location.hash && document.querySelector('.accordion')) {
+  if (window.location.hash) {
     const idArr = window.location.hash.split('#');
-    const anchor = document.getElementById(idArr[1]);
-    const anchorLink = anchor.parentNode.getElementsByTagName('a')[0];
-    // eslint-disable-next-line no-undef
-    const bsCollapse = new bootstrap.Collapse(anchor, {
-      toggle: true
-    });
-    bsCollapse.show();
-
+    const hashTarget = document.getElementById(idArr[1]);
+    if (!hashTarget) {
+      return;
+    }
+    const accordion = hashTarget.closest('.accordion');
+    if (!accordion) {
+      return;
+    }
+    const anchorLink = accordion.querySelector('[aria-controls=' + hashTarget.id + ']');
+    if (!anchorLink) {
+      return;
+    }
+    anchorLink.click();
     anchorLink.scrollIntoView({
       behavior: 'smooth'
     });

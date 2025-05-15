@@ -1,5 +1,5 @@
 /*
- * SPDX-FileCopyrightText: 2024 Bundesrepublik Deutschland, vertreten durch das BMI/ITZBund
+ * SPDX-FileCopyrightText: 2025 Bundesrepublik Deutschland, vertreten durch das BMI/ITZBund
  *
  * SPDX-License-Identifier: GPL-3.0-or-later
  */
@@ -156,9 +156,8 @@
         line-height: 1.6;
         margin-bottom: 0;
         max-width: 100%;
-        overflow-wrap: break-word;
-        overflow-y: scroll;
         padding: 8px;
+        word-break: break-word;
         word-wrap: break-word;
 
         @include media-breakpoint-up(sm) {
@@ -224,7 +223,7 @@
   }
 
   .mejs__time,
-  .mejs__button > button {
+  .mejs__button>button {
     color: var(--bs-secondary);
   }
 
@@ -285,7 +284,7 @@
   }
 
   .mejs__horizontal-volume-slider,
-  .mejs__button > button {
+  .mejs__button>button {
     &:hover,
     &:focus,
     &:active {

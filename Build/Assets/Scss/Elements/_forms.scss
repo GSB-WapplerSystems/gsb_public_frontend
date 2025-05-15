@@ -1,5 +1,5 @@
 /*
- * SPDX-FileCopyrightText: 2024 Bundesrepublik Deutschland, vertreten durch das BMI/ITZBund
+ * SPDX-FileCopyrightText: 2025 Bundesrepublik Deutschland, vertreten durch das BMI/ITZBund
  *
  * SPDX-License-Identifier: GPL-3.0-or-later
  */
@@ -20,13 +20,13 @@ legend {
   justify-content: space-between;
   margin-bottom: 16px;
 
-  + .invalid-feedback {
+  +.invalid-feedback {
     display: block;
   }
 }
 
 .radiogroup {
-  + .invalid-feedback {
+  +.invalid-feedback {
     display: block;
   }
 }
@@ -37,7 +37,7 @@ legend {
   font-size: 20px;
 
   &:focus {
-    border-bottom-color: var(--bs-secondary);
+    border-color: var(--bs-secondary);
   }
 }
 
@@ -64,7 +64,7 @@ textarea.form-control-lg {
 }
 
 .form-check {
-  + .invalid-feedback {
+  +.invalid-feedback {
     display: block;
     padding-left: 26px;
   }
@@ -83,18 +83,19 @@ textarea.form-control-lg {
   }
 }
 
+.form-label {
+  cursor: pointer;
+}
+
 .frame-type-form_formframework {
   margin-top: 0;
 
-  h1, h2, h3, h4, h5 {
+  h1,
+  h2,
+  h3,
+  h4,
+  h5 {
     font-size: 32px;
-  }
-
-  .form-label {
-    color: var(--bs-secondary);
-    cursor: pointer;
-    font-size: 16px;
-    font-weight: inherit;
   }
 
   .frame-type-text {
@@ -105,9 +106,11 @@ textarea.form-control-lg {
     }
   }
 
-  .form-control, .form-select {
-    color: $gray-900;
+  .form-control,
+  .form-select {
+    color: var(--bs-black);
     font-size: 16px;
+    padding: 15px;
   }
 
   .description {
@@ -126,4 +129,22 @@ input[type="file"] {
     margin-right: 20px;
     padding: 10px 20px;
   }
+}
+
+.form-control {
+  color: var(--bs-black);
+
+  &::placeholder {
+    color: var(--bs-gray-900);
+  }
+}
+
+.btn-outline-primary {
+  background-color: var(--bs-white);
+}
+
+.form-text {
+  color: var(--bs-gray-900);
+  display: block;
+  margin-top: 4px;
 }

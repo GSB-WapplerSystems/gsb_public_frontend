@@ -1,4 +1,4 @@
-// SPDX-FileCopyrightText: 2024 Bundesrepublik Deutschland, vertreten durch das BMI/ITZBund
+// SPDX-FileCopyrightText: 2025 Bundesrepublik Deutschland, vertreten durch das BMI/ITZBund
 //
 // SPDX-License-Identifier: GPL-3.0-or-later
 
@@ -44,6 +44,7 @@ export default {
       }
     ],
     'selector-id-pattern': null,
-    'import-notation': null
+    'import-notation': null,
+    'declaration-property-value-keyword-no-deprecated': null
   }
 };

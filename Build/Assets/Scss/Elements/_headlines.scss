@@ -1,5 +1,5 @@
 /*
- * SPDX-FileCopyrightText: 2024 Bundesrepublik Deutschland, vertreten durch das BMI/ITZBund
+ * SPDX-FileCopyrightText: 2025 Bundesrepublik Deutschland, vertreten durch das BMI/ITZBund
  *
  * SPDX-License-Identifier: GPL-3.0-or-later
  */
@@ -20,7 +20,7 @@ h1,
     }
 
     &.ce-headline-center {
-      + .date-wrapper {
+      +.date-wrapper {
         .date {
           text-align: center;
         }
@@ -32,7 +32,7 @@ h1,
     }
 
     &.ce-headline-left {
-      + .date-wrapper {
+      +.date-wrapper {
         .date {
           text-align: left;
         }
@@ -44,7 +44,7 @@ h1,
     }
 
     &.ce-headline-right {
-      + .date-wrapper {
+      +.date-wrapper {
         .date {
           text-align: right;
         }
@@ -70,7 +70,7 @@ h5,
 h6,
 .h6 {
   hyphens: auto;
-  overflow-wrap: break-word;
+  word-break: break-word;
   word-wrap: break-word;
 
   a {
@@ -93,8 +93,7 @@ h6,
     }
   }
 
-  .container-wrapper > .header-content > &,
-  .container-wrapper > .container > .header-content > & {
+  .header-underline>.header-content>& {
     @include font-size(32px);
     font-weight: 500;
     margin-bottom: 48px;

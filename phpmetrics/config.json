@@ -7,7 +7,7 @@
 		},
 		"Class with too many responsabilitites": {
 			"type": "class",
-			"lcom": ">=5",
+			"lcom": ">=7",
 			"failIfFound": true
 		}
 	}

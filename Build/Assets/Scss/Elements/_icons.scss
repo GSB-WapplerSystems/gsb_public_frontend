@@ -1,5 +1,5 @@
 /*
- * SPDX-FileCopyrightText: 2024 Bundesrepublik Deutschland, vertreten durch das BMI/ITZBund
+ * SPDX-FileCopyrightText: 2025 Bundesrepublik Deutschland, vertreten durch das BMI/ITZBund
  *
  * SPDX-License-Identifier: GPL-3.0-or-later
  */
@@ -27,25 +27,24 @@ a {
     text-decoration: none;
 
     .icon {
-      display: inline-block;
-      height: 22px;
+      display: inline;
       margin-right: 8px;
+      padding-left: 22px;
       position: relative;
-      top: 3px;
-      width: 22px;
+      top: 1px;
 
       &::after {
         background-color: var(--bs-secondary);
         content: "";
         display: block;
-        height: 22px;
+        height: 24px;
         left: 0;
         mask-position: center;
         mask-repeat: no-repeat;
         mask-size: 22px;
         position: absolute;
         top: 0;
-        width: 22px;
+        width: 24px;
 
         .stage-bg-dark &,
         .grid-light & {
@@ -242,10 +241,17 @@ a {
   position: relative;
 }
 
+/*
+ * meta-94 and meta-95 are legacy classes from a time where
+ * sign-language-page and simple-language-page
+ * site configuration was not available
+ */
 .metanav {
   .nav-link {
     &.meta-94,
-    &.meta-95 {
+    &.meta-95,
+    &.sign-language-page,
+    &.simple-language-page {
       padding-right: 42px;
       position: relative;
 
@@ -271,7 +277,8 @@ a {
       }
     }
 
-    &.meta-94 {
+    &.meta-94,
+    &.sign-language-page {
       &::after {
         mask-image: url("../Images/Icons/icon-sign-language.svg");
 
@@ -281,7 +288,8 @@ a {
       }
     }
 
-    &.meta-95 {
+    &.meta-95,
+    &.simple-language-page {
       &::after {
         mask-image: url("../Images/Icons/icon-simple-language.svg");
 
