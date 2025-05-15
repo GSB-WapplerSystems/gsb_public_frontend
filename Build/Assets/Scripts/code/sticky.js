@@ -23,7 +23,9 @@ function updatePadding() {
 }
 
 // Call on page load
-updatePadding();
+setTimeout(() => {
+  updatePadding();
+}, 50);
 
 // Call on page resize
 window.addEventListener('resize', () => {

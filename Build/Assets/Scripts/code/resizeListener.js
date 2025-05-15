@@ -3,21 +3,21 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 
 
-function detachDesktop () {
+function detachDesktop() {
   document.querySelector('.meta-desktop').appendChild(document.querySelector('.meta-item'));
 }
 
 
-function detachMobile () {
+function detachMobile() {
   document.querySelector('.meta-mobile').appendChild(document.querySelector('.meta-item'));
 }
 
-function resize () {
+function resize() {
   // Initialize the media query
   const mediaQuery = window.matchMedia('(min-width: 62rem)');
 
   // Function to do something with the media query
-  function mediaQueryListener (mediaQuery) {
+  function mediaQueryListener(mediaQuery) {
     if (mediaQuery.matches) {
       detachDesktop();
     } else {

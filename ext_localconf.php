@@ -7,7 +7,7 @@
 /*
  * This file is part of the package itzbund/gsb-public-frontend of the GSB 11 Project by ITZBund.
  *
- * Copyright (C) 2023 - 2024 Bundesrepublik Deutschland, vertreten durch das
+ * Copyright (C) 2023 - 2025 Bundesrepublik Deutschland, vertreten durch das
  * BMI/ITZBund. Author: Matthias Peltzer
  *
  * This program is free software: you can redistribute it and/or modify

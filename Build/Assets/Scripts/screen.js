@@ -32,6 +32,7 @@ import './code/totop.js';
 import './code/teaser.js';
 import './code/video-youtube.js';
 import './code/video-vimeo.js';
+import './code/jarallax.js';
 import './code/main.js';
 
 /**

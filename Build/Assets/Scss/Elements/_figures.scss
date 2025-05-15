@@ -10,12 +10,11 @@
   display: inline-block;
   position: relative;
 
-  .frame-teaser > .textpic & {
+  .frame-teaser>.textpic & {
     margin-bottom: 0;
   }
 
   .modal-content {
-    color: var(--bs-secondary);
     font-size: 18px;
   }
 

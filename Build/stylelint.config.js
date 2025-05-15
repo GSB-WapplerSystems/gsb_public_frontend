@@ -44,6 +44,7 @@ export default {
       }
     ],
     'selector-id-pattern': null,
-    'import-notation': null
+    'import-notation': null,
+    'declaration-property-value-keyword-no-deprecated': null
   }
 };

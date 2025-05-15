@@ -3,12 +3,12 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 
 import {
-  openNavMessage,
+  closeButtonMessage,
   closeNavMessage,
-  openTitleMessage,
   closeTitleMessage,
   openButtonMessage,
-  closeButtonMessage
+  openNavMessage,
+  openTitleMessage
 } from './../../i18n.js';
 
 function toggleNavState(isShow, body, headerWrapper, navbarToggler, navbarTogglerText, openTitle, closeTitle, openNav, closeNav) {

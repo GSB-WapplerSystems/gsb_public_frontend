@@ -132,13 +132,11 @@ ul {
     }
 
     li {
-      color: var(--bs-black);
       font-size: 22px;
       margin-bottom: 16px;
       position: relative;
 
       &::marker {
-        color: var(--bs-black);
         font-size: 36px;
         line-height: .5;
       }

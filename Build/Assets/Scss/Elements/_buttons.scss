@@ -58,7 +58,7 @@
   top: 4px;
   width: 32px;
 
-  @include media-breakpoint-up(md) {
+  @include media-breakpoint-up(lg) {
     right: -16px;
     top: 8%;
   }
@@ -126,7 +126,7 @@
       outline-offset: 1px !important;
     }
 
-    + .dropdown-menu {
+    +.dropdown-menu {
       background-color: var(--bs-secondary);
       color: var(--bs-body-bg);
 
@@ -235,6 +235,14 @@
       }
     }
   }
+}
+
+.btn-copyright-wrapper {
+  margin: 8px 0 -40px -8px;
+  position: relative;
+  text-align: right;
+  width: 100%;
+  z-index: 4;
 }
 
 .navbar {
