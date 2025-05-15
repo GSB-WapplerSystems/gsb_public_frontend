@@ -5,30 +5,30 @@
 [traverse(site("configuration"),"navType") == "0" || traverse(site("configuration"),"navType") == ""]
 page {
   includeCSS {
-    navigationTertiaryCss=EXT:gsb_frontend/Resources/Public/StyleSheets/navigationPrimary.css
+    navigationTertiaryCss=EXT:gsb_public_frontend/Resources/Public/StyleSheets/navigationPrimary.css
   }
   includeJSFooter {
-    navigationTertiaryJs=EXT:gsb_frontend/Resources/Public/JavaScripts/navigationPrimary.js
+    navigationTertiaryJs=EXT:gsb_public_frontend/Resources/Public/JavaScripts/navigationPrimary.js
   }
 }
 [global]
 [traverse(site("configuration"),"navType") == "1"]
 page {
   includeCSS {
-    navigationTertiaryCss=EXT:gsb_frontend/Resources/Public/StyleSheets/navigationSecondary.css
+    navigationTertiaryCss=EXT:gsb_public_frontend/Resources/Public/StyleSheets/navigationSecondary.css
   }
   includeJSFooter {
-    navigationTertiaryJs=EXT:gsb_frontend/Resources/Public/JavaScripts/navigationSecondary.js
+    navigationTertiaryJs=EXT:gsb_public_frontend/Resources/Public/JavaScripts/navigationSecondary.js
   }
 }
 [global]
 [traverse(site("configuration"),"navType") == "2"]
 page {
   includeCSS {
-    navigationTertiaryCss=EXT:gsb_frontend/Resources/Public/StyleSheets/navigationTertiary.css
+    navigationTertiaryCss=EXT:gsb_public_frontend/Resources/Public/StyleSheets/navigationTertiary.css
   }
   includeJSFooter {
-    navigationTertiaryJs=EXT:gsb_frontend/Resources/Public/JavaScripts/navigationTertiary.js
+    navigationTertiaryJs=EXT:gsb_public_frontend/Resources/Public/JavaScripts/navigationTertiary.js
   }
 }
 [global]
