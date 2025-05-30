@@ -198,7 +198,7 @@
     .ce-gallery {
       flex: 1 0 auto;
 
-      +.ce-bodytext {
+      + .ce-bodytext {
         flex: 1 1 100%;
       }
     }
@@ -208,7 +208,7 @@
     .ce-gallery {
       flex: 1 0 auto;
 
-      +.ce-bodytext {
+      + .ce-bodytext {
         flex: 1 1 100%;
       }
     }
@@ -394,6 +394,15 @@
       @media (forced-colors: active) {
         background-image: url("../Images/Icons/FileType/zip.svg");
       }
+    }
+  }
+
+  a {
+    .icon {
+      float: left;
+      height: 24px;
+      top: 6px;
+      width: 24px;
     }
   }
 }
