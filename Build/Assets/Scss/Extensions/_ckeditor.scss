@@ -144,82 +144,99 @@
   }
 
   h1 {
-    font-family: var(--bs-font-sans-serif);
     color: $black;
+    font-family: var(--bs-font-sans-serif);
     font-size: 48px;
     font-weight: 500;
     hyphens: auto;
     margin-bottom: 16px;
-    overflow-wrap: break-word;
+    word-break: break-word;
     word-wrap: break-word;
   }
 
   h2 {
-    font-family: var(--bs-font-sans-serif);
     color: $black;
+    font-family: var(--bs-font-sans-serif);
     font-size: 30px;
     font-weight: 500;
     hyphens: auto;
     margin-bottom: 16px;
-    overflow-wrap: break-word;
+    word-break: break-word;
     word-wrap: break-word;
   }
 
   h3 {
-    font-family: var(--bs-font-sans-serif);
     color: $black;
+    font-family: var(--bs-font-sans-serif);
     font-size: 24px;
     font-weight: 500;
     hyphens: auto;
     margin-bottom: 16px;
-    overflow-wrap: break-word;
+    word-break: break-word;
     word-wrap: break-word;
   }
 
   h4 {
-    font-family: var(--bs-font-sans-serif);
     color: $black;
+    font-family: var(--bs-font-sans-serif);
     font-size: 18px;
     font-weight: 500;
+    hyphens: auto;
+    word-break: break-word;
+    word-wrap: break-word;
   }
 
   h5 {
-    font-family: var(--bs-font-sans-serif);
     color: $black;
+    font-family: var(--bs-font-sans-serif);
     font-size: 16px;
     font-weight: 500;
+    hyphens: auto;
+    word-break: break-word;
+    word-wrap: break-word;
   }
 
   h6 {
-    font-family: var(--bs-font-sans-serif);
     color: $black;
+    font-family: var(--bs-font-sans-serif);
     font-size: 16px;
     font-weight: 400;
+    hyphens: auto;
+    word-break: break-word;
+    word-wrap: break-word;
   }
 
   .lead {
-    font-family: var(--bs-font-serif);
     display: block;
+    font-family: var(--bs-font-serif);
     font-size: 28px;
     font-style: italic;
     font-weight: 400;
+    hyphens: auto;
     margin-bottom: 32px;
+    word-break: break-word;
+    word-wrap: break-word;
   }
 
   p,
-  li,
-  td {
+  li {
     font-family: var(--bs-font-sans-serif);
     font-size: 22px;
+    hyphens: auto;
+    word-break: break-word;
+    word-wrap: break-word;
   }
 
   a {
-    font-family: var(--bs-font-sans-serif);
     color: $black;
     display: inline-block;
+    font-family: var(--bs-font-sans-serif);
     font-weight: 400;
+    hyphens: auto;
     position: relative;
     text-decoration: underline;
+    word-break: break-word;
+    word-wrap: break-word;
   }
 
   ul,
@@ -316,13 +333,13 @@
   .ck-content {
     blockquote,
     cite {
-      font-family: var(--bs-font-sans-serif);
       background-color: transparent;
       background-image: svg-load("../Images/Icons/icon-quotation.svg", fill=$black);
       background-position: 16px 16px;
       background-repeat: no-repeat;
       background-size: 48px;
       border: 0 none;
+      font-family: var(--bs-font-sans-serif);
       margin-top: 16px;
       padding: 64px 15px 64px 72px;
 

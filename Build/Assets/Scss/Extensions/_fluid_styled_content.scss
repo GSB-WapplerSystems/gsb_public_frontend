@@ -237,7 +237,7 @@
 }
 
 .ce-uploads {
-  overflow: hidden;
+  @include clearfix;
 
   .icon-file {
     display: inline-block;
@@ -394,6 +394,15 @@
       @media (forced-colors: active) {
         background-image: url("../Images/Icons/FileType/zip.svg");
       }
+    }
+  }
+
+  a {
+    .icon {
+      float: left;
+      height: 24px;
+      top: 6px;
+      width: 24px;
     }
   }
 }

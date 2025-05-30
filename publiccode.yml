@@ -6,7 +6,7 @@ publiccodeYmlVersion: '0.2'
 name: gsb_public_frontend
 applicationSuite: Government Site Builder 11
 url: 'https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/gsb_public_frontend'
-releaseDate: '2024-05-07'
+releaseDate: '2025-05-15'
 developmentStatus: development
 softwareType: addon
 platforms:
@@ -21,7 +21,7 @@ maintenance:
       email: governmentsitebuilder@bmi.bund.de
   contractors:
     - name: ITZBund - II B 2 - GSB 11 Team
-      until: '2024-06-30'
+      until: '2025-06-30'
 legal:
   license: GPL-3.0-or-later
   mainCopyrightOwner: '2023 - 2025 Bundesrepublik Deutschland, vertreten durch das  BMI/ITZBund'

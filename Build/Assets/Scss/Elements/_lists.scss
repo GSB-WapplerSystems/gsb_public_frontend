@@ -6,9 +6,17 @@
 
 // lists
 
+/*
+ * SPDX-FileCopyrightText: 2024 Bundesrepublik Deutschland, vertreten durch das BMI/ITZBund
+ *
+ * SPDX-License-Identifier: GPL-3.0-or-later
+ */
+
+// lists
+
 ul {
   &.ce-row {
-    list-style: none;
+    list-style-type: "";
     padding-left: 0;
   }
 
@@ -25,13 +33,13 @@ ul {
     margin-bottom: 16px;
 
     &.list-unstyled {
-      list-style: none;
+      list-style-type: "";
       margin-left: 0;
       padding-left: 0;
     }
 
     &.list-inline {
-      list-style: none;
+      list-style-type: "";
       margin-left: 0;
       padding-left: 0;
 
@@ -58,7 +66,7 @@ ul {
 
     li.list-unstyled,
     li.list-scroll {
-      list-style: none !important;
+      list-style-type: "" !important;
       margin-left: -30px;
       padding-left: 0 !important;
 
@@ -132,13 +140,11 @@ ul {
     }
 
     li {
-      color: var(--bs-black);
       font-size: 22px;
       margin-bottom: 16px;
       position: relative;
 
       &::marker {
-        color: var(--bs-black);
         font-size: 36px;
         line-height: .5;
       }
@@ -191,8 +197,12 @@ ul {
 
   &.teaser-content {
     ul {
-      list-style: none;
+      list-style-type: "";
       padding-left: 0;
     }
   }
+}
+
+.list-unstyled {
+  list-style-type: "";
 }

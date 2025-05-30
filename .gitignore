@@ -5,3 +5,4 @@ composer.lock
 /Build/node_modules/
 /Build/reports/
 /auth.json
+/.vscode/

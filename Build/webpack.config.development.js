@@ -4,12 +4,12 @@
 
 'use strict';
 
-import path from 'path';
-import {fileURLToPath} from 'url';
-import MiniCssExtractPlugin from 'mini-css-extract-plugin';
-import StyleLintPlugin from 'stylelint-webpack-plugin';
-import ESLintPlugin from 'eslint-webpack-plugin';
 import CopyPlugin from 'copy-webpack-plugin';
+import ESLintPlugin from 'eslint-webpack-plugin';
+import MiniCssExtractPlugin from 'mini-css-extract-plugin';
+import path from 'path';
+import StyleLintPlugin from 'stylelint-webpack-plugin';
+import { fileURLToPath } from 'url';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 
@@ -107,7 +107,10 @@ export default {
 
     new CopyPlugin({
       patterns: [
-        {from: './Assets/Static', to: './'}
+        {from: './Assets/Static', to: './'},
+        {from: './Assets/Fonts/*.license', to() {
+            return "./Fonts/[name][ext]";
+        }}
       ]
     }),
 

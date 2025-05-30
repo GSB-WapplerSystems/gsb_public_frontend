@@ -2,7 +2,7 @@
 //
 // SPDX-License-Identifier: GPL-3.0-or-later
 
-function modalGallery () {
+function modalGallery() {
   const carouselItem = document.querySelectorAll('.carousel-item img');
   const windowHeight = window.innerHeight * 0.75;
   carouselItem.forEach(function (element) {

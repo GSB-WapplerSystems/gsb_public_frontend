@@ -70,6 +70,16 @@ textarea {
 }
 
 .ce-bodytext {
+  p,
+  li,
+  dt,
+  dd,
+  a {
+    hyphens: auto;
+    word-break: break-word;
+    word-wrap: break-word;
+  }
+
   strong,
   em,
   .text-uppercase,
