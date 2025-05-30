@@ -102,7 +102,10 @@ export default {
 
     new CopyPlugin({
       patterns: [
-        {from: './Assets/Static', to: './'}
+        {from: './Assets/Static', to: './'},
+        {from: './Assets/Fonts/*.license', to() {
+            return "./Fonts/[name][ext]";
+        }}
       ]
     }),
 
