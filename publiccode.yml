@@ -44,10 +44,10 @@ description:
       veröffentlicht wurde.**
 
 
-      ## Erweiterung: gsb\_public\_frontend
+      ## Erweiterung: gsb_public_frontend
 
       Die Extension gsb\_public\_frontend enthält das Standard Frontend des GSB 11,
-      auf Basis des Styleguide des Bundes.
+      auf Ohne Styleguide des Bundes.
 
     features:
       - Frontend Styles
@@ -67,7 +67,7 @@ description:
       ## Extension: gsb\_public\_frontend
 
       The extension gsb\_public\_frontend contains the standard frontend of the GSB 11,
-      based on the federal style guide.
+      without the federal style guide.
 
     features:
       - Frontend Styles
