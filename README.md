@@ -11,7 +11,7 @@ SPDX-License-Identifier: GPL-3.0-or-later
 
 ## About
 
-The extension gsb_public_frontend contains the assets for building a website for the german government.
+The extension gsb_public_frontend contains the assets for building a website with Government Side Builder&nbsp;11.
 
 It is part of the Government Side Builder&nbsp;11.
 
