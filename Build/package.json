@@ -38,7 +38,7 @@
 		"postcss": "8.5.6",
 		"postcss-inline-svg": "6.0.0",
 		"postcss-loader": "8.1.1",
-		"postcss-preset-env": "10.2.3",
+		"postcss-preset-env": "10.2.4",
 		"postcss-pxtorem": "6.1.0",
 		"postcss-svgo": "7.0.2",
 		"sass": "1.89.2",
