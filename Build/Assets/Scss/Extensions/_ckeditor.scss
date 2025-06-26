@@ -143,7 +143,7 @@
     padding-left: 0;
   }
 
-  h1 {
+  h1, .h1 {
     color: $black;
     font-family: var(--bs-font-sans-serif);
     font-size: 48px;
@@ -154,7 +154,7 @@
     word-wrap: break-word;
   }
 
-  h2 {
+  h2, .h2 {
     color: $black;
     font-family: var(--bs-font-sans-serif);
     font-size: 30px;
@@ -165,7 +165,7 @@
     word-wrap: break-word;
   }
 
-  h3 {
+  h3, .h3 {
     color: $black;
     font-family: var(--bs-font-sans-serif);
     font-size: 24px;
@@ -176,7 +176,7 @@
     word-wrap: break-word;
   }
 
-  h4 {
+  h4, .h4 {
     color: $black;
     font-family: var(--bs-font-sans-serif);
     font-size: 18px;
@@ -186,7 +186,7 @@
     word-wrap: break-word;
   }
 
-  h5 {
+  h5, .h5 {
     color: $black;
     font-family: var(--bs-font-sans-serif);
     font-size: 16px;
@@ -196,7 +196,7 @@
     word-wrap: break-word;
   }
 
-  h6 {
+  h6, .h6 {
     color: $black;
     font-family: var(--bs-font-sans-serif);
     font-size: 16px;
