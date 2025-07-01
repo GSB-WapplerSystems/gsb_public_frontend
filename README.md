@@ -11,7 +11,9 @@ SPDX-License-Identifier: GPL-3.0-or-later
 
 ## About
 
-The extension gsb_public_frontend contains the assets for building a website with Government Side Builder&nbsp;11.
+The extension `gsb_public_frontend` contains the assets for building a website with Government Side Builder&nbsp;11.
+
+> Note: If you have installed `gsb_frontend`, the combination of `EXT:gsb_public_frontend` and `EXT:gsb_private_frontend` is a direct replacement. See the documentation in this [README.md](#upgrading-from-extgsb_frontend)
 
 It is part of the Government Side Builder&nbsp;11.
 
@@ -23,13 +25,21 @@ The best way to install this extension is to start with the [GSB Sitepackage Kic
 
 ## Quick installation without GSB Sitepackage Kickstarter
 
-In a composer-based TYPO3 installation you can install the extension EXT:gsb_public_frontend via composer:
+In a composer-based TYPO3 installation you can install the extension `EXT:gsb_public_frontend` via composer:
 
 ```sh
 composer require itzbund/gsb-public-frontend
 ```
 
 In TYPO3 installations above version 11.5 the extension will be automatically installed. You do not have to activate it manually.
+
+## Upgrading from `EXT:gsb_frontend`
+
+There is no configuration needed for `EXT:gsb_private_frontend` once it is installed, but the static Typoscript template of `EXT:gsb_public_frontend` has to be added. This can be done by running the upgarde wizard provided by `EXT:gsb_public_frontend`, or by adding the static typoscript template for `EXT:gsb_public_frontend` in the all places where the static typoscript template for `EXT:gsb_frontend` was added.
+
+On the command line you can upgrade via `vendor/bin/typo3 upgrade:run gsbpublicfrontend_verifyConfigurationWizard` (on standard composer based installations. Otherwise: depending on your project structure).
+
+See the [official documentation for upgrade wizards][typo3-upgrade-wizard] for other options.
 
 ## Usage
 
@@ -48,3 +58,4 @@ To get started, have a look at our [detailed contribution walkthrough][contribut
 [contribution-url]: https://git.gsb-itzbund.de/gsb11/extensions/gitlab-profile/-/blob/main/CONTRIBUTING.md
 [typo3-image]: https://img.shields.io/badge/TYPO3-12-orange.svg
 [typo3-url]: https://get.typo3.org/version/12
+[typo3-upgrade-wizard]: https://docs.typo3.org/m/typo3/reference-coreapi/main/en-us/Administration/Upgrade/Major/PostupgradeTasks/Index.html#run-the-upgrade-wizard
