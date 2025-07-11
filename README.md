@@ -7,7 +7,7 @@ SPDX-License-Identifier: GPL-3.0-or-later
 <!-- PROJECT SHIELDS -->
 # GSB&nbsp;11 Extension gsb_public_frontend
 
-[![TYPO3 12][typo3-image]][typo3-url]
+[![TYPO3 13][typo3-image]][typo3-url]
 
 ## About
 
@@ -35,7 +35,8 @@ In TYPO3 installations above version 11.5 the extension will be automatically in
 
 ## Upgrading from `EXT:gsb_frontend`
 
-There is no configuration needed for `EXT:gsb_private_frontend` once it is installed, but the static Typoscript template of `EXT:gsb_public_frontend` has to be added. This can be done by running the upgarde wizard provided by `EXT:gsb_public_frontend`, or by adding the static typoscript template for `EXT:gsb_public_frontend` in the all places where the static typoscript template for `EXT:gsb_frontend` was added.
+There is no configuration needed for `EXT:gsb_private_frontend` once it is installed, but the static Typoscript template of `EXT:gsb_public_frontend` has to be added. This can be done by running the upgarde wizard provided by `EXT:gsb_public_frontend`,
+or by adding the static typoscript template for `EXT:gsb_public_frontend` in the all places where the static typoscript template for `EXT:gsb_frontend` was added.
 
 On the command line you can upgrade via `vendor/bin/typo3 upgrade:run gsbpublicfrontend_verifyConfigurationWizard` (on standard composer based installations. Otherwise: depending on your project structure).
 
@@ -56,6 +57,6 @@ To get started, have a look at our [detailed contribution walkthrough][contribut
 [gsb11-readme-url]: https://gitlab.opencode.de/bmi/government-site-builder-11/extensions
 [kickstarter-url]: https://gitlab.opencode.de/bmi/government-site-builder-11/extensions/gsb-sitepackage-kickstarter
 [contribution-url]: https://git.gsb-itzbund.de/gsb11/extensions/gitlab-profile/-/blob/main/CONTRIBUTING.md
-[typo3-image]: https://img.shields.io/badge/TYPO3-12-orange.svg
-[typo3-url]: https://get.typo3.org/version/12
+[typo3-image]: https://img.shields.io/badge/TYPO3-13-orange.svg
+[typo3-url]: https://get.typo3.org/version/13
 [typo3-upgrade-wizard]: https://docs.typo3.org/m/typo3/reference-coreapi/main/en-us/Administration/Upgrade/Major/PostupgradeTasks/Index.html#run-the-upgrade-wizard
