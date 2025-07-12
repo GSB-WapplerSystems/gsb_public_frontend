@@ -37,7 +37,7 @@
 				"sass-loader": "16.0.5",
 				"style-loader": "4.0.0",
 				"stylelint": "16.21.1",
-				"stylelint-checkstyle-reporter": "1.1.0",
+				"stylelint-checkstyle-reporter": "1.1.1",
 				"stylelint-config-recommended": "16.0.0",
 				"stylelint-config-recommended-scss": "15.0.1",
 				"stylelint-config-standard": "38.0.0",
@@ -6373,9 +6373,9 @@
 			}
 		},
 		"node_modules/stylelint-checkstyle-reporter": {
-			"version": "1.1.0",
-			"resolved": "https://registry.npmjs.org/stylelint-checkstyle-reporter/-/stylelint-checkstyle-reporter-1.1.0.tgz",
-			"integrity": "sha512-WhLZQWmT6pNADMb42LkXfoQdld8Vkt/JXzJBa7HZwH3BU4IF605n4nQx/h//YvwgcAbdjNWTE8tyGsiSOW8P1g==",
+			"version": "1.1.1",
+			"resolved": "https://registry.npmjs.org/stylelint-checkstyle-reporter/-/stylelint-checkstyle-reporter-1.1.1.tgz",
+			"integrity": "sha512-QFtEQ/v4EdNp+Dl9uheULfBY1zJzaME1D1LFBd53T5S05FMVzjlXj2Vu3Ds0RShSB9BwlqdeAyiBRvHwob5ubw==",
 			"dev": true,
 			"license": "MIT",
 			"dependencies": {
