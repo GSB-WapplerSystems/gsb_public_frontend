@@ -11,6 +11,13 @@ import 'mediaelement/build/mediaelement-and-player.js';
 import 'mediaelement/build/lang/de.js';
 
 /**
+ * Import A11Y plugin (JS + CSS)
+ */
+import './mediaelement/plugins/a11y/a11y.js';
+import './mediaelement/plugins/a11y/a11y-i18n.js';
+import './mediaelement/plugins/a11y/a11y.css';
+
+/**
  * Including own javascript parts
  */
 import './code/mediaelements.js';
