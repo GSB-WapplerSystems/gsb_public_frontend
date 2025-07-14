@@ -20,7 +20,7 @@
   .video {
     .mejs__controls {
       background: initial;
-      background-color: $blue-100 !important;
+      background-color: $cyan !important;
       z-index: 1 !important;
     }
   }
@@ -41,8 +41,8 @@
     }
 
     .mejs__overlay {
-      align-items: flex-end;
-      justify-content: flex-start;
+      align-items: center;
+      justify-content: center;
     }
   }
 
@@ -76,7 +76,7 @@
         content: "";
         display: block;
         height: 120px;
-        mask-image: url("../Images/Icons/icon-video.svg");
+        mask-image: url("../Images/Icons/play-fill.svg");
         mask-position: 27px 24px;
         mask-repeat: no-repeat;
         mask-size: 64px;
@@ -90,7 +90,7 @@
       }
 
       @media (forced-colors: active) {
-        background-image: url("../Images/Icons/icon-video.svg");
+        background-image: url("../Images/Icons/play-fill.svg");
         background-position: 27px 24px;
         background-repeat: no-repeat;
         background-size: 64px;
@@ -204,9 +204,14 @@
     }
   }
 
-  .mejs__horizontal-volume-total {
-    background: $white;
-    border-color: var(--bs-secondary);
+  .mejs__time {
+    color: var(--bs-secondary);
+    font-weight: normal;
+  }
+
+  .mejs__time-current,
+  .mejs__time-handle-content {
+    background: var(--bs-secondary);
   }
 
   .mejs__captions-text,
@@ -215,21 +220,6 @@
     box-shadow: 0 0 0 var(--bs-secondary);
     display: inline-block;
     padding: 5px;
-  }
-
-  .mejs__horizontal-volume-current {
-    background: var(--bs-secondary);
-    border-right-color: $white;
-  }
-
-  .mejs__time,
-  .mejs__button>button {
-    color: var(--bs-secondary);
-  }
-
-  .mejs__time-current,
-  .mejs__time-handle-content {
-    background: var(--bs-secondary);
   }
 
   .mejs__captions-selector-label,
@@ -258,20 +248,12 @@
   }
 
   .mejs__overlay-button {
-    background-color: $white;
-    border: 2px solid var(--bs-secondary);
+    background-color: $white-transparent;
+    border: 2px solid $white;
     border-radius: 50%;
-    height: 120px;
-    margin-bottom: 50px;
-    margin-left: 10px;
+    width: 115px;
+    height: 115px;
     padding: 0;
-    width: 120px;
-
-    &:hover,
-    &:focus,
-    &:active {
-      border: 2px solid var(--bs-secondary);
-    }
 
     svg {
       border-radius: 50%;
@@ -281,15 +263,81 @@
       padding: 25px;
       width: 100%;
     }
+
+    &:hover,
+    &:active {
+      border: 2px solid var(--bs-secondary);
+      background-color: $white;
+    }
+
+    &:focus {
+      background-color: var(--bs-secondary);
+      outline: 4px solid var(--bs-secondary);
+      outline-offset: 2px;
+
+      svg {
+        fill: $white;
+      }
+    }
   }
 
-  .mejs__horizontal-volume-slider,
-  .mejs__button>button {
-    &:hover,
-    &:focus,
-    &:active {
-      outline-color: var(--bs-secondary) !important;
+  .mejs__volume-slider {
+    background-color: $blue-800;
+  }
+
+  .mejs__volume-total {
+    background: $white;
+    border-color: var(--bs-secondary);
+    width: .25rem;
+  }
+
+  .mejs__volume-current {
+    background: var(--bs-secondary);
+    border-right-color: $white;
+  }
+
+  .mejs__button {
+    width: auto;
+    border-left: 1px solid var(--bs-secondary);
+    margin: .25rem 0;
+    padding: 0 1rem;
+    height: 2rem;
+    text-align: center;
+
+    > button {
+      display: inline-block;
+      position: relative;
+      margin: .35rem 0;
+      background-repeat: no-repeat;
+      background-position: center;
+      padding-bottom: 2px;
+      border-bottom: 2px solid transparent;
+      color: var(--bs-secondary);
+
+      &:hover,
+      &:active {
+        outline: inherit !important;
+        border-bottom: 2px solid var(--bs-secondary);
+      }
+
+      &:focus {
+        outline-color: var(--bs-secondary) !important;
+        outline-width: 4px;
+        outline-offset: 2px;
+      }
     }
+
+    &.mejs__playpause-button {
+      border: 0;
+    }
+  }
+
+  .mejs__video-description-button > button {
+    background-image: url('../Images/Icons/video-description-icon.svg');
+  }
+
+  .mejs__audio-description-button > button {
+    background-image: url('../Images/Icons/audio-description-icon.svg');
   }
 
   .youtube-wrapper {

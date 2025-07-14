@@ -34,7 +34,7 @@ function mediaelements() {
         iPadUseNativeControls: true,
         iPhoneUseNativeControls: true,
         AndroidUseNativeControls: true,
-        videoVolume: 'horizontal',
+        videoVolume: 'vertical',
         nocookie: true,
         iconSprite: image
       });
@@ -60,7 +60,7 @@ function mediaelements() {
         iPadUseNativeControls: true,
         iPhoneUseNativeControls: true,
         AndroidUseNativeControls: true,
-        audioVolume: 'horizontal',
+        audioVolume: 'vertical',
         nocookie: true,
         iconSprite: image
       });

@@ -15,7 +15,6 @@ import 'mediaelement/build/lang/de.js';
  */
 import './mediaelement/plugins/a11y/a11y.js';
 import './mediaelement/plugins/a11y/a11y-i18n.js';
-import './mediaelement/plugins/a11y/a11y.css';
 
 /**
  * Including own javascript parts
