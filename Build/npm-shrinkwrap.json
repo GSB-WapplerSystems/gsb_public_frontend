@@ -16,15 +16,15 @@
 				"swiper": "11.2.10"
 			},
 			"devDependencies": {
-				"@eslint/js": "9.30.0",
+				"@eslint/js": "9.31.0",
 				"autoprefixer": "10.4.21",
 				"copy-webpack-plugin": "13.0.0",
 				"css-loader": "7.1.2",
-				"eslint": "9.30.0",
+				"eslint": "9.31.0",
 				"eslint-formatter-junit": "8.40.0",
 				"eslint-webpack-plugin": "5.0.2",
 				"fast-glob": "3.3.3",
-				"globals": "16.2.0",
+				"globals": "16.3.0",
 				"mini-css-extract-plugin": "2.9.2",
 				"path": "0.12.7",
 				"postcss": "8.5.6",
@@ -32,19 +32,19 @@
 				"postcss-loader": "8.1.1",
 				"postcss-preset-env": "10.2.4",
 				"postcss-pxtorem": "6.1.0",
-				"postcss-svgo": "7.0.2",
+				"postcss-svgo": "7.1.0",
 				"sass": "1.89.2",
 				"sass-loader": "16.0.5",
 				"style-loader": "4.0.0",
-				"stylelint": "16.21.0",
-				"stylelint-checkstyle-reporter": "1.0.0",
+				"stylelint": "16.21.1",
+				"stylelint-checkstyle-reporter": "1.1.1",
 				"stylelint-config-recommended": "16.0.0",
 				"stylelint-config-recommended-scss": "15.0.1",
 				"stylelint-config-standard": "38.0.0",
 				"stylelint-order": "7.0.0",
 				"stylelint-scss": "6.12.1",
 				"stylelint-webpack-plugin": "5.0.1",
-				"webpack": "5.99.9",
+				"webpack": "5.100.1",
 				"webpack-cli": "6.0.1",
 				"xml2js": "0.6.2"
 			}
@@ -1347,9 +1347,9 @@
 			}
 		},
 		"node_modules/@eslint/js": {
-			"version": "9.30.0",
-			"resolved": "https://registry.npmjs.org/@eslint/js/-/js-9.30.0.tgz",
-			"integrity": "sha512-Wzw3wQwPvc9sHM+NjakWTcPx11mbZyiYHuwWa/QfZ7cIRX7WK54PSk7bdyXDaoaopUcMatv1zaQvOAAO8hCdww==",
+			"version": "9.31.0",
+			"resolved": "https://registry.npmjs.org/@eslint/js/-/js-9.31.0.tgz",
+			"integrity": "sha512-LOm5OVt7D4qiKCqoiPbA7LWmI+tbw1VbTUowBcUMgQSuM6poJufkFkYDcQpo5KfgD39TnNySV26QjOh7VFpSyw==",
 			"dev": true,
 			"license": "MIT",
 			"engines": {
@@ -1971,16 +1971,6 @@
 			"dev": true,
 			"license": "MIT"
 		},
-		"node_modules/@trysound/sax": {
-			"version": "0.2.0",
-			"resolved": "https://registry.npmjs.org/@trysound/sax/-/sax-0.2.0.tgz",
-			"integrity": "sha512-L7z9BgrNEcYyUYtF+HaEfiS5ebkh9jXqbszz7pC0hRBPaatV0XjSD3+eHrpqFemQfgwiFF0QPIarnIihIDn7OA==",
-			"dev": true,
-			"license": "ISC",
-			"engines": {
-				"node": ">=10.13.0"
-			}
-		},
 		"node_modules/@types/eslint": {
 			"version": "9.6.1",
 			"resolved": "https://registry.npmjs.org/@types/eslint/-/eslint-9.6.1.tgz",
@@ -2004,9 +1994,9 @@
 			}
 		},
 		"node_modules/@types/estree": {
-			"version": "1.0.6",
-			"resolved": "https://registry.npmjs.org/@types/estree/-/estree-1.0.6.tgz",
-			"integrity": "sha512-AYnb1nQyY49te+VRAVgmzfcgjYS91mY5P0TKUDCLEM+gNnA+3T6rWITXRLYCpahpqSQbN5cE+gHpnPyXjHWxcw==",
+			"version": "1.0.8",
+			"resolved": "https://registry.npmjs.org/@types/estree/-/estree-1.0.8.tgz",
+			"integrity": "sha512-dWHzHa2WqEXI/O1E9OjrocMTKJl2mSrEolh1Iomrv6U+JuNwaHXsXx9bLu5gG7BUWFIN0skIQJQ/L1rIex4X6w==",
 			"dev": true,
 			"license": "MIT"
 		},
@@ -2304,6 +2294,19 @@
 			},
 			"engines": {
 				"node": ">=0.4.0"
+			}
+		},
+		"node_modules/acorn-import-phases": {
+			"version": "1.0.3",
+			"resolved": "https://registry.npmjs.org/acorn-import-phases/-/acorn-import-phases-1.0.3.tgz",
+			"integrity": "sha512-jtKLnfoOzm28PazuQ4dVBcE9Jeo6ha1GAJvq3N0LlNOszmTfx+wSycBehn+FN0RnyeR77IBxN/qVYMw0Rlj0Xw==",
+			"dev": true,
+			"license": "MIT",
+			"engines": {
+				"node": ">=10.13.0"
+			},
+			"peerDependencies": {
+				"acorn": "^8.14.0"
 			}
 		},
 		"node_modules/acorn-jsx": {
@@ -2610,20 +2613,20 @@
 			"license": "MIT"
 		},
 		"node_modules/cacheable": {
-			"version": "1.10.0",
-			"resolved": "https://registry.npmjs.org/cacheable/-/cacheable-1.10.0.tgz",
-			"integrity": "sha512-SSgQTAnhd7WlJXnGlIi4jJJOiHzgnM5wRMEPaXAU4kECTAMpBoYKoZ9i5zHmclIEZbxcu3j7yY/CF8DTmwIsHg==",
+			"version": "1.10.1",
+			"resolved": "https://registry.npmjs.org/cacheable/-/cacheable-1.10.1.tgz",
+			"integrity": "sha512-Fa2BZY0CS9F0PFc/6aVA6tgpOdw+hmv9dkZOlHXII5v5Hw+meJBIWDcPrG9q/dXxGcNbym5t77fzmawrBQfTmQ==",
 			"dev": true,
 			"license": "MIT",
 			"dependencies": {
-				"hookified": "^1.8.2",
-				"keyv": "^5.3.3"
+				"hookified": "^1.10.0",
+				"keyv": "^5.3.4"
 			}
 		},
 		"node_modules/cacheable/node_modules/keyv": {
-			"version": "5.3.3",
-			"resolved": "https://registry.npmjs.org/keyv/-/keyv-5.3.3.tgz",
-			"integrity": "sha512-Rwu4+nXI9fqcxiEHtbkvoes2X+QfkTRo1TMkPfwzipGsJlJO/z69vqB4FNl9xJ3xCpAcbkvmEabZfPzrwN3+gQ==",
+			"version": "5.3.4",
+			"resolved": "https://registry.npmjs.org/keyv/-/keyv-5.3.4.tgz",
+			"integrity": "sha512-ypEvQvInNpUe+u+w8BIcPkQvEqXquyyibWE/1NB5T2BTzIpS5cGEV1LZskDzPSTvNAaT4+5FutvzlvnkxOSKlw==",
 			"dev": true,
 			"license": "MIT",
 			"dependencies": {
@@ -2783,13 +2786,13 @@
 			"license": "MIT"
 		},
 		"node_modules/commander": {
-			"version": "7.2.0",
-			"resolved": "https://registry.npmjs.org/commander/-/commander-7.2.0.tgz",
-			"integrity": "sha512-QrWXB+ZQSVPmIWIhtEO9H+gwHaMGYiF5ChvoJ+K9ZGHG/sVsa6yiesAD1GC/x46sET00Xlwo1u49RVVVzvcSkw==",
+			"version": "11.1.0",
+			"resolved": "https://registry.npmjs.org/commander/-/commander-11.1.0.tgz",
+			"integrity": "sha512-yPVavfyCcRhmorC7rWlkHn15b4wDVgVmBA7kV4QVBsF7kv/9TKJAbAXVTxvTnwP8HHKjRCJDClKbciiYS7p0DQ==",
 			"dev": true,
 			"license": "MIT",
 			"engines": {
-				"node": ">= 10"
+				"node": ">=16"
 			}
 		},
 		"node_modules/concat-map": {
@@ -3329,9 +3332,9 @@
 			}
 		},
 		"node_modules/eslint": {
-			"version": "9.30.0",
-			"resolved": "https://registry.npmjs.org/eslint/-/eslint-9.30.0.tgz",
-			"integrity": "sha512-iN/SiPxmQu6EVkf+m1qpBxzUhE12YqFLOSySuOyVLJLEF9nzTf+h/1AJYc1JWzCnktggeNrjvQGLngDzXirU6g==",
+			"version": "9.31.0",
+			"resolved": "https://registry.npmjs.org/eslint/-/eslint-9.31.0.tgz",
+			"integrity": "sha512-QldCVh/ztyKJJZLr4jXNUByx3gR+TDYZCRXEktiZoUR3PGy4qCmSbkxcIle8GEwGpb5JBZazlaJ/CxLidXdEbQ==",
 			"dev": true,
 			"license": "MIT",
 			"dependencies": {
@@ -3339,9 +3342,9 @@
 				"@eslint-community/regexpp": "^4.12.1",
 				"@eslint/config-array": "^0.21.0",
 				"@eslint/config-helpers": "^0.3.0",
-				"@eslint/core": "^0.14.0",
+				"@eslint/core": "^0.15.0",
 				"@eslint/eslintrc": "^3.3.1",
-				"@eslint/js": "9.30.0",
+				"@eslint/js": "9.31.0",
 				"@eslint/plugin-kit": "^0.3.1",
 				"@humanfs/node": "^0.16.6",
 				"@humanwhocodes/module-importer": "^1.0.1",
@@ -3453,6 +3456,19 @@
 			"peerDependencies": {
 				"eslint": "^8.0.0 || ^9.0.0",
 				"webpack": "^5.0.0"
+			}
+		},
+		"node_modules/eslint/node_modules/@eslint/core": {
+			"version": "0.15.1",
+			"resolved": "https://registry.npmjs.org/@eslint/core/-/core-0.15.1.tgz",
+			"integrity": "sha512-bkOp+iumZCCbt1K1CmWf0R9pM5yKpDv+ZXtvSyQpudrI9kuFLp+bM2WOPXImuD/ceQuaa8f5pj93Y7zyECIGNA==",
+			"dev": true,
+			"license": "Apache-2.0",
+			"dependencies": {
+				"@types/json-schema": "^7.0.15"
+			},
+			"engines": {
+				"node": "^18.18.0 || ^20.9.0 || >=21.1.0"
 			}
 		},
 		"node_modules/espree": {
@@ -3814,9 +3830,9 @@
 			}
 		},
 		"node_modules/globals": {
-			"version": "16.2.0",
-			"resolved": "https://registry.npmjs.org/globals/-/globals-16.2.0.tgz",
-			"integrity": "sha512-O+7l9tPdHCU320IigZZPj5zmRCFG9xHmx9cU8FqU2Rp+JN714seHV+2S9+JslCpY4gJwU2vOGox0wzgae/MCEg==",
+			"version": "16.3.0",
+			"resolved": "https://registry.npmjs.org/globals/-/globals-16.3.0.tgz",
+			"integrity": "sha512-bqWEnJ1Nt3neqx2q5SFfGS8r/ahumIakg3HcwtNlrVlwXIeNumWn/c7Pn/wKzGhf6SaW6H6uWXLqC30STCMchQ==",
 			"dev": true,
 			"license": "MIT",
 			"engines": {
@@ -3885,9 +3901,9 @@
 			}
 		},
 		"node_modules/hookified": {
-			"version": "1.9.1",
-			"resolved": "https://registry.npmjs.org/hookified/-/hookified-1.9.1.tgz",
-			"integrity": "sha512-u3pxtGhKjcSXnGm1CX6aXS9xew535j3lkOCegbA6jdyh0BaAjTbXI4aslKstCr6zUNtoCxFGFKwjbSHdGrMB8g==",
+			"version": "1.10.0",
+			"resolved": "https://registry.npmjs.org/hookified/-/hookified-1.10.0.tgz",
+			"integrity": "sha512-dJw0492Iddsj56U1JsSTm9E/0B/29a1AuoSLRAte8vQg/kaTGF3IgjEWT8c8yG4cC10+HisE1x5QAwR0Xwc+DA==",
 			"dev": true,
 			"license": "MIT"
 		},
@@ -5731,14 +5747,14 @@
 			}
 		},
 		"node_modules/postcss-svgo": {
-			"version": "7.0.2",
-			"resolved": "https://registry.npmjs.org/postcss-svgo/-/postcss-svgo-7.0.2.tgz",
-			"integrity": "sha512-5Dzy66JlnRM6pkdOTF8+cGsB1fnERTE8Nc+Eed++fOWo1hdsBptCsbG8UuJkgtZt75bRtMJIrPeZmtfANixdFA==",
+			"version": "7.1.0",
+			"resolved": "https://registry.npmjs.org/postcss-svgo/-/postcss-svgo-7.1.0.tgz",
+			"integrity": "sha512-KnAlfmhtoLz6IuU3Sij2ycusNs4jPW+QoFE5kuuUOK8awR6tMxZQrs5Ey3BUz7nFCzT3eqyFgqkyrHiaU2xx3w==",
 			"dev": true,
 			"license": "MIT",
 			"dependencies": {
 				"postcss-value-parser": "^4.2.0",
-				"svgo": "^3.3.2"
+				"svgo": "^4.0.0"
 			},
 			"engines": {
 				"node": "^18.12.0 || ^20.9.0 || >= 18"
@@ -6284,9 +6300,9 @@
 			}
 		},
 		"node_modules/stylelint": {
-			"version": "16.21.0",
-			"resolved": "https://registry.npmjs.org/stylelint/-/stylelint-16.21.0.tgz",
-			"integrity": "sha512-ki3PpJGG7xhm3WtINoWGnlvqAmbqSexoRMbEMJzlwewSIOqPRKPlq452c22xAdEJISVi80r+I7KL9GPUiwFgbg==",
+			"version": "16.21.1",
+			"resolved": "https://registry.npmjs.org/stylelint/-/stylelint-16.21.1.tgz",
+			"integrity": "sha512-WCXdXnYK2tpCbebgMF0Bme3YZH/Rh/UXerj75twYo4uLULlcrLwFVdZTvTEF8idFnAcW21YUDJFyKOfaf6xJRw==",
 			"dev": true,
 			"funding": [
 				{
@@ -6327,7 +6343,7 @@
 				"micromatch": "^4.0.8",
 				"normalize-path": "^3.0.0",
 				"picocolors": "^1.1.1",
-				"postcss": "^8.5.5",
+				"postcss": "^8.5.6",
 				"postcss-resolve-nested-selector": "^0.1.6",
 				"postcss-safe-parser": "^7.0.1",
 				"postcss-selector-parser": "^7.1.0",
@@ -6347,9 +6363,9 @@
 			}
 		},
 		"node_modules/stylelint-checkstyle-reporter": {
-			"version": "1.0.0",
-			"resolved": "https://registry.npmjs.org/stylelint-checkstyle-reporter/-/stylelint-checkstyle-reporter-1.0.0.tgz",
-			"integrity": "sha512-M8fauIsOmcepq5QtIxbjNXu2TSDuyCkODFlBKov4iH14NCKzxZYLUBlsX39HkT837qPP8y7n7UHmyewRzGRL1g==",
+			"version": "1.1.1",
+			"resolved": "https://registry.npmjs.org/stylelint-checkstyle-reporter/-/stylelint-checkstyle-reporter-1.1.1.tgz",
+			"integrity": "sha512-QFtEQ/v4EdNp+Dl9uheULfBY1zJzaME1D1LFBd53T5S05FMVzjlXj2Vu3Ds0RShSB9BwlqdeAyiBRvHwob5ubw==",
 			"dev": true,
 			"license": "MIT",
 			"dependencies": {
@@ -6358,6 +6374,9 @@
 			},
 			"bin": {
 				"stylelint-checkstyle-reporter": "dist/reporter-with-stdin.mjs"
+			},
+			"engines": {
+				"node": ">=20"
 			}
 		},
 		"node_modules/stylelint-config-recommended": {
@@ -6523,15 +6542,15 @@
 			}
 		},
 		"node_modules/stylelint/node_modules/flat-cache": {
-			"version": "6.1.10",
-			"resolved": "https://registry.npmjs.org/flat-cache/-/flat-cache-6.1.10.tgz",
-			"integrity": "sha512-B6/v1f0NwjxzmeOhzfXPGWpKBVA207LS7lehaVKQnFrVktcFRfkzjZZ2gwj2i1TkEUMQht7ZMJbABUT5N+V1Nw==",
+			"version": "6.1.11",
+			"resolved": "https://registry.npmjs.org/flat-cache/-/flat-cache-6.1.11.tgz",
+			"integrity": "sha512-zfOAns94mp7bHG/vCn9Ru2eDCmIxVQ5dELUHKjHfDEOJmHNzE+uGa6208kfkgmtym4a0FFjEuFksCXFacbVhSg==",
 			"dev": true,
 			"license": "MIT",
 			"dependencies": {
-				"cacheable": "^1.10.0",
+				"cacheable": "^1.10.1",
 				"flatted": "^3.3.3",
-				"hookified": "^1.9.1"
+				"hookified": "^1.10.0"
 			}
 		},
 		"node_modules/stylelint/node_modules/ignore": {
@@ -6620,51 +6639,30 @@
 			}
 		},
 		"node_modules/svgo": {
-			"version": "3.3.2",
-			"resolved": "https://registry.npmjs.org/svgo/-/svgo-3.3.2.tgz",
-			"integrity": "sha512-OoohrmuUlBs8B8o6MB2Aevn+pRIH9zDALSR+6hhqVfa6fRwG/Qw9VUMSMW9VNg2CFc/MTIfabtdOVl9ODIJjpw==",
+			"version": "4.0.0",
+			"resolved": "https://registry.npmjs.org/svgo/-/svgo-4.0.0.tgz",
+			"integrity": "sha512-VvrHQ+9uniE+Mvx3+C9IEe/lWasXCU0nXMY2kZeLrHNICuRiC8uMPyM14UEaMOFA5mhyQqEkB02VoQ16n3DLaw==",
 			"dev": true,
 			"license": "MIT",
 			"dependencies": {
-				"@trysound/sax": "0.2.0",
-				"commander": "^7.2.0",
+				"commander": "^11.1.0",
 				"css-select": "^5.1.0",
-				"css-tree": "^2.3.1",
+				"css-tree": "^3.0.1",
 				"css-what": "^6.1.0",
 				"csso": "^5.0.5",
-				"picocolors": "^1.0.0"
+				"picocolors": "^1.1.1",
+				"sax": "^1.4.1"
 			},
 			"bin": {
-				"svgo": "bin/svgo"
+				"svgo": "bin/svgo.js"
 			},
 			"engines": {
-				"node": ">=14.0.0"
+				"node": ">=16"
 			},
 			"funding": {
 				"type": "opencollective",
 				"url": "https://opencollective.com/svgo"
 			}
-		},
-		"node_modules/svgo/node_modules/css-tree": {
-			"version": "2.3.1",
-			"resolved": "https://registry.npmjs.org/css-tree/-/css-tree-2.3.1.tgz",
-			"integrity": "sha512-6Fv1DV/TYw//QF5IzQdqsNDjx/wc8TrMBZsqjL9eW01tWb7R7k/mq+/VXfJCl7SoD5emsJop9cOByJZfs8hYIw==",
-			"dev": true,
-			"license": "MIT",
-			"dependencies": {
-				"mdn-data": "2.0.30",
-				"source-map-js": "^1.0.1"
-			},
-			"engines": {
-				"node": "^10 || ^12.20.0 || ^14.13.0 || >=15.0.0"
-			}
-		},
-		"node_modules/svgo/node_modules/mdn-data": {
-			"version": "2.0.30",
-			"resolved": "https://registry.npmjs.org/mdn-data/-/mdn-data-2.0.30.tgz",
-			"integrity": "sha512-GaqWWShW4kv/G9IEucWScBx9G1/vsFZZJUO+tD26M8J8z3Kw5RDQjaoZe03YAClgeS/SWPOcb4nkFBTEi5DUEA==",
-			"dev": true,
-			"license": "CC0-1.0"
 		},
 		"node_modules/swiper": {
 			"version": "11.2.10",
@@ -6985,22 +6983,23 @@
 			}
 		},
 		"node_modules/webpack": {
-			"version": "5.99.9",
-			"resolved": "https://registry.npmjs.org/webpack/-/webpack-5.99.9.tgz",
-			"integrity": "sha512-brOPwM3JnmOa+7kd3NsmOUOwbDAj8FT9xDsG3IW0MgbN9yZV7Oi/s/+MNQ/EcSMqw7qfoRyXPoeEWT8zLVdVGg==",
+			"version": "5.100.1",
+			"resolved": "https://registry.npmjs.org/webpack/-/webpack-5.100.1.tgz",
+			"integrity": "sha512-YJB/ESPUe2Locd0NKXmw72Dx8fZQk1gTzI6rc9TAT4+Sypbnhl8jd8RywB1bDsDF9Dy1RUR7gn3q/ZJTd0OZZg==",
 			"dev": true,
 			"license": "MIT",
 			"dependencies": {
 				"@types/eslint-scope": "^3.7.7",
-				"@types/estree": "^1.0.6",
+				"@types/estree": "^1.0.8",
 				"@types/json-schema": "^7.0.15",
 				"@webassemblyjs/ast": "^1.14.1",
 				"@webassemblyjs/wasm-edit": "^1.14.1",
 				"@webassemblyjs/wasm-parser": "^1.14.1",
-				"acorn": "^8.14.0",
+				"acorn": "^8.15.0",
+				"acorn-import-phases": "^1.0.3",
 				"browserslist": "^4.24.0",
 				"chrome-trace-event": "^1.0.2",
-				"enhanced-resolve": "^5.17.1",
+				"enhanced-resolve": "^5.17.2",
 				"es-module-lexer": "^1.2.1",
 				"eslint-scope": "5.1.1",
 				"events": "^3.2.0",
@@ -7014,7 +7013,7 @@
 				"tapable": "^2.1.1",
 				"terser-webpack-plugin": "^5.3.11",
 				"watchpack": "^2.4.1",
-				"webpack-sources": "^3.2.3"
+				"webpack-sources": "^3.3.3"
 			},
 			"bin": {
 				"webpack": "bin/webpack.js"
@@ -7101,9 +7100,9 @@
 			}
 		},
 		"node_modules/webpack-sources": {
-			"version": "3.2.3",
-			"resolved": "https://registry.npmjs.org/webpack-sources/-/webpack-sources-3.2.3.tgz",
-			"integrity": "sha512-/DyMEOrDgLKKIG0fmvtz+4dUX/3Ghozwgm6iPp8KRhvn+eQf9+Q7GWxVNMk3+uCPWfdXYC4ExGBckIXdFEfH1w==",
+			"version": "3.3.3",
+			"resolved": "https://registry.npmjs.org/webpack-sources/-/webpack-sources-3.3.3.tgz",
+			"integrity": "sha512-yd1RBzSGanHkitROoPFd6qsrxt+oFhg/129YzheDGqeustzX0vTZJZsSsQjVQC4yzBQ56K55XU8gaNCtIzOnTg==",
 			"dev": true,
 			"license": "MIT",
 			"engines": {
