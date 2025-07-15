@@ -20,11 +20,21 @@ function mediaelements() {
     videoPlayer.forEach(function (videoPlayer) {
       // eslint-disable-next-line no-undef
       new MediaElementPlayer(videoPlayer, {
+        features: [
+          'playpause',
+          'progress',
+          'current',
+          'duration',
+          'tracks',
+          'a11y',
+          'volume',
+          'fullscreen'
+        ],
         toggleCaptionsButtonWhenOnlyOne: true,
         iPadUseNativeControls: true,
         iPhoneUseNativeControls: true,
         AndroidUseNativeControls: true,
-        videoVolume: 'horizontal',
+        videoVolume: 'vertical',
         nocookie: true,
         iconSprite: image
       });
@@ -36,11 +46,21 @@ function mediaelements() {
     audioPlayer.forEach(function (audioPlayer) {
       // eslint-disable-next-line no-undef
       new MediaElementPlayer(audioPlayer, {
+        features: [
+          'playpause',
+          'progress',
+          'current',
+          'duration',
+          'tracks',
+          'a11y',
+          'volume',
+          'fullscreen'
+        ],
         toggleCaptionsButtonWhenOnlyOne: true,
         iPadUseNativeControls: true,
         iPhoneUseNativeControls: true,
         AndroidUseNativeControls: true,
-        audioVolume: 'horizontal',
+        audioVolume: 'vertical',
         nocookie: true,
         iconSprite: image
       });
