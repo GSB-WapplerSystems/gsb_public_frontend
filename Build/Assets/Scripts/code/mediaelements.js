@@ -3,7 +3,7 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 
 const prefix = document.currentScript.src.replace(/\/JavaScripts\/.*\.js.*/, '');
-const image = `${prefix}/Images/mejs-controls.svg`;
+const image = `${prefix}/Images/mejs-controls-gsb.svg`;
 
 function mediaelements() {
   const language = document.querySelector('html').getAttribute('lang');
@@ -15,16 +15,15 @@ function mediaelements() {
     mejs.i18n.language('en');
   }
 
-  const videoPlayer = document.querySelectorAll('.video-local video');
-  if (document.querySelector('.video-local video')) {
-    videoPlayer.forEach(function (videoPlayer) {
+  const videoPlayerElements = document.querySelectorAll('.video-local video');
+  if (videoPlayerElements.length > 0) {
+    videoPlayerElements.forEach((videoElement) => {
       // eslint-disable-next-line no-undef
-      new MediaElementPlayer(videoPlayer, {
+      new MediaElementPlayer(videoElement, {
         features: [
           'playpause',
           'progress',
           'current',
-          'duration',
           'tracks',
           'a11y',
           'volume',
@@ -35,8 +34,30 @@ function mediaelements() {
         iPhoneUseNativeControls: true,
         AndroidUseNativeControls: true,
         videoVolume: 'vertical',
-        nocookie: true,
-        iconSprite: image
+        iconSprite: image,
+        success: (mediaElement, originalNode, instance) => {
+          const container = instance.container;
+          const captionsButton = container.querySelector('.mejs__captions-button');
+          if (!captionsButton) return;
+
+          const svgUse = captionsButton.querySelector('svg use');
+          if (!svgUse) return;
+
+          const updateCaptionsIcon = () => {
+            const isEnabled = captionsButton.classList.contains('mejs__captions-enabled');
+            const newHref = `${image}#${isEnabled ? 'icon-captions-fill' : 'icon-captions'}`;
+            svgUse.setAttribute('href', newHref);
+            svgUse.setAttribute('xlink:href', newHref);
+          };
+
+          updateCaptionsIcon();
+
+          const observer = new MutationObserver(updateCaptionsIcon);
+          observer.observe(captionsButton, {
+            attributes: true,
+            attributeFilter: ['class']
+          });
+        }
       });
     });
   }
@@ -61,7 +82,6 @@ function mediaelements() {
         iPhoneUseNativeControls: true,
         AndroidUseNativeControls: true,
         audioVolume: 'vertical',
-        nocookie: true,
         iconSprite: image
       });
     });
