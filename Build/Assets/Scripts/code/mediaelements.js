@@ -30,9 +30,6 @@ function mediaelements() {
           'fullscreen'
         ],
         toggleCaptionsButtonWhenOnlyOne: true,
-        iPadUseNativeControls: true,
-        iPhoneUseNativeControls: true,
-        AndroidUseNativeControls: true,
         videoVolume: 'vertical',
         iconSprite: image,
         success: (mediaElement, originalNode, instance) => {
@@ -78,9 +75,6 @@ function mediaelements() {
           'fullscreen'
         ],
         toggleCaptionsButtonWhenOnlyOne: true,
-        iPadUseNativeControls: true,
-        iPhoneUseNativeControls: true,
-        AndroidUseNativeControls: true,
         audioVolume: 'vertical',
         iconSprite: image
       });
