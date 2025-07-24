@@ -31,6 +31,7 @@ function mediaelements() {
           'fullscreen'
         ],
         toggleCaptionsButtonWhenOnlyOne: true,
+        hideVolumeOnTouchDevices: false,
         iconSprite: image,
         success: (mediaElement, originalNode, instance) => {
           const container = instance.container;
@@ -76,6 +77,7 @@ function mediaelements() {
         ],
         toggleCaptionsButtonWhenOnlyOne: true,
         audioVolume: 'vertical',
+        hideVolumeOnTouchDevices: false,
         iconSprite: image
       });
     });
