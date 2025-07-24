@@ -22,6 +22,11 @@
       background: initial;
       background-color: $cyan !important;
       z-index: 1 !important;
+      padding: 0 .225rem;
+
+      @include media-breakpoint-up(lg) {
+        padding: 0 .625rem;
+      }
     }
   }
 
@@ -308,10 +313,14 @@
     width: auto;
     border-left: 1px solid var(--bs-secondary);
     margin: .25rem 0;
-    padding: 0 1rem;
+    padding: 0 .5rem;
     height: 2rem;
     text-align: center;
     opacity: 1 !important;
+
+    @include media-breakpoint-up(lg) {
+      padding: 0 1rem;
+    }
 
     > button {
       display: inline-block;
@@ -344,6 +353,7 @@
 
   .mejs__video-description-button > button {
     height: 1.25rem;
+    padding-bottom: 2px;
     background-image: url('../Images/Icons/video-description-icon.svg');
 
     &:hover {
@@ -353,6 +363,7 @@
 
   .mejs__audio-description-button > button {
     height: 1.25rem;
+    padding-bottom: 2px;
     background-image: url('../Images/Icons/audio-description-icon.svg');
 
     &:hover {

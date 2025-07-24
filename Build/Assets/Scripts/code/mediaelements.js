@@ -24,6 +24,7 @@ function mediaelements() {
           'playpause',
           'progress',
           'current',
+          'duration',
           'tracks',
           'a11y',
           'volume',
