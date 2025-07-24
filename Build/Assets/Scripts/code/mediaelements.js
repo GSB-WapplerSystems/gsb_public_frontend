@@ -31,7 +31,6 @@ function mediaelements() {
           'fullscreen'
         ],
         toggleCaptionsButtonWhenOnlyOne: true,
-        videoVolume: 'vertical',
         iconSprite: image,
         success: (mediaElement, originalNode, instance) => {
           const container = instance.container;
@@ -89,8 +88,4 @@ if (document.querySelector('audio, video')) {
 
 if (document.querySelector('.mejs__poster-img')) {
   document.querySelector('.mejs__poster-img').setAttribute('alt', '');
-}
-
-if (document.querySelector('.mejs__horizontal-volume-slider')) {
-  document.querySelector('.mejs__horizontal-volume-slider').removeAttribute('href');
 }
