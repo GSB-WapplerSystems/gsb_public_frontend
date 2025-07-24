@@ -31,7 +31,7 @@ function mediaelements() {
           'fullscreen'
         ],
         toggleCaptionsButtonWhenOnlyOne: true,
-        videoVolume: 'vertical',
+        hideVolumeOnTouchDevices: false,
         iconSprite: image,
         success: (mediaElement, originalNode, instance) => {
           const container = instance.container;
@@ -77,6 +77,7 @@ function mediaelements() {
         ],
         toggleCaptionsButtonWhenOnlyOne: true,
         audioVolume: 'vertical',
+        hideVolumeOnTouchDevices: false,
         iconSprite: image
       });
     });
@@ -89,8 +90,4 @@ if (document.querySelector('audio, video')) {
 
 if (document.querySelector('.mejs__poster-img')) {
   document.querySelector('.mejs__poster-img').setAttribute('alt', '');
-}
-
-if (document.querySelector('.mejs__horizontal-volume-slider')) {
-  document.querySelector('.mejs__horizontal-volume-slider').removeAttribute('href');
 }
