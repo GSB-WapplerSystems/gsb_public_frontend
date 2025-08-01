@@ -14,7 +14,9 @@ export default [
       ecmaVersion: "latest",
       sourceType: "module",
       globals: {
-        ...globals.browser
+        ...globals.browser,
+        mejs: 'readonly',
+        MediaElementPlayer: 'readonly'
       }
     },
     rules: {
