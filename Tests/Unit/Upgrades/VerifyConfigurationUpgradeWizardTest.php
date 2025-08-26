@@ -71,7 +71,7 @@ class VerifyConfigurationUpgradeWizardTest extends UnitTestCase
     {
         $reflection = new \ReflectionClass(VerifyConfigurationUpgradeWizard::class);
         $interfaces = $reflection->getInterfaceNames();
-        
+
         self::assertContains('TYPO3\\CMS\\Install\\Updates\\UpgradeWizardInterface', $interfaces);
         self::assertContains('TYPO3\\CMS\\Install\\Updates\\RepeatableInterface', $interfaces);
     }
@@ -174,7 +174,7 @@ class VerifyConfigurationUpgradeWizardTest extends UnitTestCase
     {
         $reflection = new \ReflectionClass(VerifyConfigurationUpgradeWizard::class);
         $attributes = $reflection->getAttributes();
-        
+
         $hasUpgradeWizardAttribute = false;
         foreach ($attributes as $attribute) {
             if ($attribute->getName() === 'TYPO3\\CMS\\Install\\Attribute\\UpgradeWizard') {
@@ -184,7 +184,7 @@ class VerifyConfigurationUpgradeWizardTest extends UnitTestCase
                 break;
             }
         }
-        
+
         self::assertTrue($hasUpgradeWizardAttribute, 'UpgradeWizard attribute not found');
     }
 

@@ -109,7 +109,7 @@ class ConfigurationTemplateServiceTest extends UnitTestCase
     {
         $expectedRecords = [
             ['uid' => 1, 'title' => 'Template 1'],
-            ['uid' => 2, 'title' => 'Template 2']
+            ['uid' => 2, 'title' => 'Template 2'],
         ];
 
         $this->connectionPoolMock
@@ -175,7 +175,7 @@ class ConfigurationTemplateServiceTest extends UnitTestCase
     {
         $templateRecords = [
             ['uid' => 1, 'include_static_file' => 'EXT:gsb_frontend/Configuration/TypoScript'],
-            ['uid' => 2, 'include_static_file' => 'EXT:gsb_frontend/Configuration/TypoScript']
+            ['uid' => 2, 'include_static_file' => 'EXT:gsb_frontend/Configuration/TypoScript'],
         ];
 
         // Mock getTemplateRecordsWithoutInclude
@@ -264,7 +264,7 @@ class ConfigurationTemplateServiceTest extends UnitTestCase
     {
         $templateRecords = [
             ['uid' => 1, 'include_static_file' => 'EXT:gsb_frontend/Configuration/TypoScript'],
-            ['uid' => 2, 'include_static_file' => 'EXT:gsb_frontend/Configuration/TypoScript']
+            ['uid' => 2, 'include_static_file' => 'EXT:gsb_frontend/Configuration/TypoScript'],
         ];
 
         // Mock getTemplateRecordsWithoutInclude
