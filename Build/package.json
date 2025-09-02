@@ -44,7 +44,7 @@
 		"sass": "1.91.0",
 		"sass-loader": "16.0.5",
 		"style-loader": "4.0.0",
-		"stylelint": "16.21.1",
+		"stylelint": "16.23.1",
 		"stylelint-checkstyle-reporter": "1.1.1",
 		"stylelint-config-recommended": "16.0.0",
 		"stylelint-config-recommended-scss": "15.0.1",
