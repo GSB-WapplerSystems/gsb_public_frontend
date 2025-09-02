@@ -333,10 +333,13 @@
       border-bottom: 2px solid transparent;
       color: var(--bs-secondary);
 
-      &:hover,
-      &:active {
+      &:hover {
         outline: inherit !important;
         border-bottom: 2px solid var(--bs-secondary);
+      }
+
+      &:active {
+        outline: inherit !important;
       }
 
       &:focus {
@@ -351,23 +354,31 @@
     }
   }
 
-  .mejs__video-description-button > button {
-    height: 1.25rem;
-    padding-bottom: 2px;
-    background-image: url('../Images/Icons/video-description-icon.svg');
+  .mejs__video-description-button {
+    button {
+      height: 1.25rem;
+      padding-bottom: 2px;
+      background-image: url('../Images/Icons/video-description-icon.svg');
+    }
 
-    &:hover {
-      background-image: url('../Images/Icons/video-description-icon-fill.svg');
+    &.video-description-on {
+      button {
+        background-image: url('../Images/Icons/video-description-icon-fill.svg');
+      }
     }
   }
 
-  .mejs__audio-description-button > button {
-    height: 1.25rem;
-    padding-bottom: 2px;
-    background-image: url('../Images/Icons/audio-description-icon.svg');
+  .mejs__audio-description-button {
+    button {
+      height: 1.25rem;
+      padding-bottom: 2px;
+      background-image: url('../Images/Icons/audio-description-icon.svg');
+    }
 
-    &:hover {
-      background-image: url('../Images/Icons/audio-description-icon-fill.svg');
+    &.audio-description-on {
+      button {
+        background-image: url('../Images/Icons/audio-description-icon-fill.svg');
+      }
     }
   }
 
@@ -389,7 +400,6 @@
     button:not(:disabled),
     [type="button"]:not(:disabled) {
       outline: inherit !important;
-      border-bottom: 2px solid var(--bs-secondary);
     }
   }
 }
