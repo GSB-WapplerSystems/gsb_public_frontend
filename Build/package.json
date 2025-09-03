@@ -41,7 +41,7 @@
 		"postcss-preset-env": "10.3.1",
 		"postcss-pxtorem": "6.1.0",
 		"postcss-svgo": "7.1.0",
-		"sass": "1.91.0",
+		"sass": "1.92.0",
 		"sass-loader": "16.0.5",
 		"style-loader": "4.0.0",
 		"stylelint": "16.23.1",
