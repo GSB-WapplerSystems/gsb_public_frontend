@@ -38,6 +38,14 @@ function mediaelements() {
           const captionsButton = container.querySelector('.mejs__captions-button');
           if (!captionsButton) return;
 
+          const captionsMenu = container.querySelector('.mejs__captions-selector');
+          if (captionsMenu) {
+            captionsMenu.style.display = 'none';
+            captionsMenu.setAttribute('aria-hidden', 'true');
+            captionsMenu.querySelectorAll('input, label, [tabindex]')
+            .forEach(el => el.setAttribute('tabindex', '-1'));
+          }
+
           const svgUse = captionsButton.querySelector('svg use');
           if (!svgUse) return;
 
@@ -49,13 +57,13 @@ function mediaelements() {
           };
 
           updateCaptionsIcon();
-
           const observer = new MutationObserver(updateCaptionsIcon);
           observer.observe(captionsButton, {
             attributes: true,
             attributeFilter: ['class']
           });
         }
+
       });
     });
   }
