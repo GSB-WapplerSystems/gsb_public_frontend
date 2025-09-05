@@ -318,6 +318,10 @@
     text-align: center;
     opacity: 1 !important;
 
+    svg {
+      fill: var(--bs-secondary);
+    }
+
     @include media-breakpoint-up(lg) {
       padding: 0 1rem;
     }
