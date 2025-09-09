@@ -50,20 +50,20 @@
 			}
 		},
 		"node_modules/@babel/code-frame": {
-			"version": "7.26.2",
+			"version": "7.27.1",
 			"dev": true,
 			"license": "MIT",
 			"dependencies": {
-				"@babel/helper-validator-identifier": "^7.25.9",
+				"@babel/helper-validator-identifier": "^7.27.1",
 				"js-tokens": "^4.0.0",
-				"picocolors": "^1.0.0"
+				"picocolors": "^1.1.1"
 			},
 			"engines": {
 				"node": ">=6.9.0"
 			}
 		},
 		"node_modules/@babel/helper-validator-identifier": {
-			"version": "7.25.9",
+			"version": "7.27.1",
 			"dev": true,
 			"license": "MIT",
 			"engines": {
@@ -1183,16 +1183,16 @@
 			}
 		},
 		"node_modules/@dual-bundle/import-meta-resolve": {
-			"version": "4.1.0",
+			"version": "4.2.1",
 			"dev": true,
 			"license": "MIT",
 			"funding": {
 				"type": "github",
-				"url": "https://github.com/sponsors/wooorm"
+				"url": "https://github.com/sponsors/JounQin"
 			}
 		},
 		"node_modules/@eslint-community/eslint-utils": {
-			"version": "4.8.0",
+			"version": "4.9.0",
 			"dev": true,
 			"license": "MIT",
 			"dependencies": {
@@ -1332,27 +1332,15 @@
 			}
 		},
 		"node_modules/@humanfs/node": {
-			"version": "0.16.6",
+			"version": "0.16.7",
 			"dev": true,
 			"license": "Apache-2.0",
 			"dependencies": {
 				"@humanfs/core": "^0.19.1",
-				"@humanwhocodes/retry": "^0.3.0"
+				"@humanwhocodes/retry": "^0.4.0"
 			},
 			"engines": {
 				"node": ">=18.18.0"
-			}
-		},
-		"node_modules/@humanfs/node/node_modules/@humanwhocodes/retry": {
-			"version": "0.3.1",
-			"dev": true,
-			"license": "Apache-2.0",
-			"engines": {
-				"node": ">=18.18"
-			},
-			"funding": {
-				"type": "github",
-				"url": "https://github.com/sponsors/nzakas"
 			}
 		},
 		"node_modules/@humanwhocodes/module-importer": {
@@ -1368,7 +1356,7 @@
 			}
 		},
 		"node_modules/@humanwhocodes/retry": {
-			"version": "0.4.2",
+			"version": "0.4.3",
 			"dev": true,
 			"license": "Apache-2.0",
 			"engines": {
@@ -1407,16 +1395,12 @@
 			}
 		},
 		"node_modules/@jridgewell/gen-mapping": {
-			"version": "0.3.8",
+			"version": "0.3.13",
 			"dev": true,
 			"license": "MIT",
 			"dependencies": {
-				"@jridgewell/set-array": "^1.2.1",
-				"@jridgewell/sourcemap-codec": "^1.4.10",
+				"@jridgewell/sourcemap-codec": "^1.5.0",
 				"@jridgewell/trace-mapping": "^0.3.24"
-			},
-			"engines": {
-				"node": ">=6.0.0"
 			}
 		},
 		"node_modules/@jridgewell/resolve-uri": {
@@ -1427,16 +1411,8 @@
 				"node": ">=6.0.0"
 			}
 		},
-		"node_modules/@jridgewell/set-array": {
-			"version": "1.2.1",
-			"dev": true,
-			"license": "MIT",
-			"engines": {
-				"node": ">=6.0.0"
-			}
-		},
 		"node_modules/@jridgewell/source-map": {
-			"version": "0.3.6",
+			"version": "0.3.11",
 			"dev": true,
 			"license": "MIT",
 			"dependencies": {
@@ -1445,12 +1421,12 @@
 			}
 		},
 		"node_modules/@jridgewell/sourcemap-codec": {
-			"version": "1.5.0",
+			"version": "1.5.5",
 			"dev": true,
 			"license": "MIT"
 		},
 		"node_modules/@jridgewell/trace-mapping": {
-			"version": "0.3.25",
+			"version": "0.3.30",
 			"dev": true,
 			"license": "MIT",
 			"dependencies": {
@@ -1540,7 +1516,7 @@
 			}
 		},
 		"node_modules/@parcel/watcher": {
-			"version": "2.5.0",
+			"version": "2.5.1",
 			"dev": true,
 			"hasInstallScript": true,
 			"license": "MIT",
@@ -1559,23 +1535,23 @@
 				"url": "https://opencollective.com/parcel"
 			},
 			"optionalDependencies": {
-				"@parcel/watcher-android-arm64": "2.5.0",
-				"@parcel/watcher-darwin-arm64": "2.5.0",
-				"@parcel/watcher-darwin-x64": "2.5.0",
-				"@parcel/watcher-freebsd-x64": "2.5.0",
-				"@parcel/watcher-linux-arm-glibc": "2.5.0",
-				"@parcel/watcher-linux-arm-musl": "2.5.0",
-				"@parcel/watcher-linux-arm64-glibc": "2.5.0",
-				"@parcel/watcher-linux-arm64-musl": "2.5.0",
-				"@parcel/watcher-linux-x64-glibc": "2.5.0",
-				"@parcel/watcher-linux-x64-musl": "2.5.0",
-				"@parcel/watcher-win32-arm64": "2.5.0",
-				"@parcel/watcher-win32-ia32": "2.5.0",
-				"@parcel/watcher-win32-x64": "2.5.0"
+				"@parcel/watcher-android-arm64": "2.5.1",
+				"@parcel/watcher-darwin-arm64": "2.5.1",
+				"@parcel/watcher-darwin-x64": "2.5.1",
+				"@parcel/watcher-freebsd-x64": "2.5.1",
+				"@parcel/watcher-linux-arm-glibc": "2.5.1",
+				"@parcel/watcher-linux-arm-musl": "2.5.1",
+				"@parcel/watcher-linux-arm64-glibc": "2.5.1",
+				"@parcel/watcher-linux-arm64-musl": "2.5.1",
+				"@parcel/watcher-linux-x64-glibc": "2.5.1",
+				"@parcel/watcher-linux-x64-musl": "2.5.1",
+				"@parcel/watcher-win32-arm64": "2.5.1",
+				"@parcel/watcher-win32-ia32": "2.5.1",
+				"@parcel/watcher-win32-x64": "2.5.1"
 			}
 		},
 		"node_modules/@parcel/watcher-linux-x64-glibc": {
-			"version": "2.5.0",
+			"version": "2.5.1",
 			"cpu": [
 				"x64"
 			],
@@ -1594,7 +1570,7 @@
 			}
 		},
 		"node_modules/@parcel/watcher-linux-x64-musl": {
-			"version": "2.5.0",
+			"version": "2.5.1",
 			"cpu": [
 				"x64"
 			],
@@ -1675,11 +1651,11 @@
 			"license": "MIT"
 		},
 		"node_modules/@types/node": {
-			"version": "22.10.5",
+			"version": "24.3.1",
 			"dev": true,
 			"license": "MIT",
 			"dependencies": {
-				"undici-types": "~6.20.0"
+				"undici-types": "~7.10.0"
 			}
 		},
 		"node_modules/@types/yargs": {
@@ -1889,7 +1865,7 @@
 			}
 		},
 		"node_modules/acorn-import-phases": {
-			"version": "1.0.3",
+			"version": "1.0.4",
 			"dev": true,
 			"license": "MIT",
 			"engines": {
@@ -2065,7 +2041,7 @@
 			}
 		},
 		"node_modules/brace-expansion": {
-			"version": "1.1.11",
+			"version": "1.1.12",
 			"dev": true,
 			"license": "MIT",
 			"dependencies": {
@@ -2085,7 +2061,7 @@
 			}
 		},
 		"node_modules/browserslist": {
-			"version": "4.25.3",
+			"version": "4.25.4",
 			"dev": true,
 			"funding": [
 				{
@@ -2103,8 +2079,8 @@
 			],
 			"license": "MIT",
 			"dependencies": {
-				"caniuse-lite": "^1.0.30001735",
-				"electron-to-chromium": "^1.5.204",
+				"caniuse-lite": "^1.0.30001737",
+				"electron-to-chromium": "^1.5.211",
 				"node-releases": "^2.0.19",
 				"update-browserslist-db": "^1.1.3"
 			},
@@ -2146,7 +2122,7 @@
 			}
 		},
 		"node_modules/caniuse-lite": {
-			"version": "1.0.30001737",
+			"version": "1.0.30001741",
 			"dev": true,
 			"funding": [
 				{
@@ -2452,7 +2428,7 @@
 			}
 		},
 		"node_modules/css-select": {
-			"version": "5.1.0",
+			"version": "5.2.2",
 			"dev": true,
 			"license": "BSD-2-Clause",
 			"dependencies": {
@@ -2479,7 +2455,7 @@
 			}
 		},
 		"node_modules/css-what": {
-			"version": "6.1.0",
+			"version": "6.2.2",
 			"dev": true,
 			"license": "BSD-2-Clause",
 			"engines": {
@@ -2589,14 +2565,6 @@
 				"node": ">=8"
 			}
 		},
-		"node_modules/dir-glob/node_modules/path-type": {
-			"version": "4.0.0",
-			"dev": true,
-			"license": "MIT",
-			"engines": {
-				"node": ">=8"
-			}
-		},
 		"node_modules/dom-serializer": {
 			"version": "2.0.0",
 			"dev": true,
@@ -2652,7 +2620,7 @@
 			}
 		},
 		"node_modules/electron-to-chromium": {
-			"version": "1.5.208",
+			"version": "1.5.215",
 			"dev": true,
 			"license": "ISC"
 		},
@@ -2662,7 +2630,7 @@
 			"license": "MIT"
 		},
 		"node_modules/enhanced-resolve": {
-			"version": "5.18.0",
+			"version": "5.18.3",
 			"dev": true,
 			"license": "MIT",
 			"dependencies": {
@@ -2712,7 +2680,7 @@
 			}
 		},
 		"node_modules/es-module-lexer": {
-			"version": "1.6.0",
+			"version": "1.7.0",
 			"dev": true,
 			"license": "MIT"
 		},
@@ -2968,7 +2936,7 @@
 			"license": "MIT"
 		},
 		"node_modules/fast-uri": {
-			"version": "3.0.5",
+			"version": "3.1.0",
 			"dev": true,
 			"funding": [
 				{
@@ -2991,7 +2959,7 @@
 			}
 		},
 		"node_modules/fastq": {
-			"version": "1.18.0",
+			"version": "1.19.1",
 			"dev": true,
 			"license": "ISC",
 			"dependencies": {
@@ -3263,12 +3231,12 @@
 			}
 		},
 		"node_modules/immutable": {
-			"version": "5.0.3",
+			"version": "5.1.3",
 			"dev": true,
 			"license": "MIT"
 		},
 		"node_modules/import-fresh": {
-			"version": "3.3.0",
+			"version": "3.3.1",
 			"dev": true,
 			"license": "MIT",
 			"dependencies": {
@@ -3513,7 +3481,7 @@
 			}
 		},
 		"node_modules/known-css-properties": {
-			"version": "0.36.0",
+			"version": "0.37.0",
 			"dev": true,
 			"license": "MIT"
 		},
@@ -3718,7 +3686,7 @@
 			"optional": true
 		},
 		"node_modules/node-releases": {
-			"version": "2.0.19",
+			"version": "2.0.20",
 			"dev": true,
 			"license": "MIT"
 		},
@@ -3858,6 +3826,14 @@
 			"version": "1.0.7",
 			"dev": true,
 			"license": "MIT"
+		},
+		"node_modules/path-type": {
+			"version": "4.0.0",
+			"dev": true,
+			"license": "MIT",
+			"engines": {
+				"node": ">=8"
+			}
 		},
 		"node_modules/picocolors": {
 			"version": "1.1.1",
@@ -4869,7 +4845,7 @@
 			}
 		},
 		"node_modules/readdirp": {
-			"version": "4.1.1",
+			"version": "4.1.2",
 			"dev": true,
 			"license": "MIT",
 			"engines": {
@@ -4946,7 +4922,7 @@
 			}
 		},
 		"node_modules/reusify": {
-			"version": "1.0.4",
+			"version": "1.1.0",
 			"dev": true,
 			"license": "MIT",
 			"engines": {
@@ -5108,7 +5084,7 @@
 			"license": "MIT"
 		},
 		"node_modules/semver": {
-			"version": "7.6.3",
+			"version": "7.7.2",
 			"dev": true,
 			"license": "ISC",
 			"bin": {
@@ -5392,8 +5368,6 @@
 		},
 		"node_modules/stylelint-config-standard": {
 			"version": "38.0.0",
-			"resolved": "https://registry.npmjs.org/stylelint-config-standard/-/stylelint-config-standard-38.0.0.tgz",
-			"integrity": "sha512-uj3JIX+dpFseqd/DJx8Gy3PcRAJhlEZ2IrlFOc4LUxBX/PNMEQ198x7LCOE2Q5oT9Vw8nyc4CIL78xSqPr6iag==",
 			"dev": true,
 			"funding": [
 				{
@@ -5452,8 +5426,13 @@
 				"stylelint": "^16.0.2"
 			}
 		},
+		"node_modules/stylelint-scss/node_modules/known-css-properties": {
+			"version": "0.36.0",
+			"dev": true,
+			"license": "MIT"
+		},
 		"node_modules/stylelint-scss/node_modules/mdn-data": {
-			"version": "2.21.0",
+			"version": "2.24.0",
 			"dev": true,
 			"license": "CC0-1.0"
 		},
@@ -5510,11 +5489,6 @@
 			"engines": {
 				"node": ">= 4"
 			}
-		},
-		"node_modules/stylelint/node_modules/known-css-properties": {
-			"version": "0.37.0",
-			"dev": true,
-			"license": "MIT"
 		},
 		"node_modules/stylelint/node_modules/resolve-from": {
 			"version": "5.0.0",
@@ -5649,20 +5623,24 @@
 			"license": "MIT"
 		},
 		"node_modules/tapable": {
-			"version": "2.2.1",
+			"version": "2.2.3",
 			"dev": true,
 			"license": "MIT",
 			"engines": {
 				"node": ">=6"
+			},
+			"funding": {
+				"type": "opencollective",
+				"url": "https://opencollective.com/webpack"
 			}
 		},
 		"node_modules/terser": {
-			"version": "5.37.0",
+			"version": "5.44.0",
 			"dev": true,
 			"license": "BSD-2-Clause",
 			"dependencies": {
 				"@jridgewell/source-map": "^0.3.3",
-				"acorn": "^8.8.2",
+				"acorn": "^8.15.0",
 				"commander": "^2.20.0",
 				"source-map-support": "~0.5.20"
 			},
@@ -5674,7 +5652,7 @@
 			}
 		},
 		"node_modules/terser-webpack-plugin": {
-			"version": "5.3.11",
+			"version": "5.3.14",
 			"dev": true,
 			"license": "MIT",
 			"dependencies": {
@@ -5739,12 +5717,12 @@
 			"license": "MIT"
 		},
 		"node_modules/tinyglobby": {
-			"version": "0.2.12",
+			"version": "0.2.15",
 			"dev": true,
 			"license": "MIT",
 			"dependencies": {
-				"fdir": "^6.4.3",
-				"picomatch": "^4.0.2"
+				"fdir": "^6.5.0",
+				"picomatch": "^4.0.3"
 			},
 			"engines": {
 				"node": ">=12.0.0"
@@ -5754,9 +5732,12 @@
 			}
 		},
 		"node_modules/tinyglobby/node_modules/fdir": {
-			"version": "6.4.3",
+			"version": "6.5.0",
 			"dev": true,
 			"license": "MIT",
+			"engines": {
+				"node": ">=12.0.0"
+			},
 			"peerDependencies": {
 				"picomatch": "^3 || ^4"
 			},
@@ -5767,7 +5748,7 @@
 			}
 		},
 		"node_modules/tinyglobby/node_modules/picomatch": {
-			"version": "4.0.2",
+			"version": "4.0.3",
 			"dev": true,
 			"license": "MIT",
 			"engines": {
@@ -5800,7 +5781,7 @@
 			}
 		},
 		"node_modules/undici-types": {
-			"version": "6.20.0",
+			"version": "7.10.0",
 			"dev": true,
 			"license": "MIT"
 		},
@@ -5859,7 +5840,7 @@
 			"license": "MIT"
 		},
 		"node_modules/watchpack": {
-			"version": "2.4.2",
+			"version": "2.4.4",
 			"dev": true,
 			"license": "MIT",
 			"dependencies": {
