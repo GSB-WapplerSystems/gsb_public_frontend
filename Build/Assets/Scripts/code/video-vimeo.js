@@ -12,7 +12,7 @@ function vimeo() {
       const srcID = src.split('https://vimeo.com/');
       vimeoTube.remove();
       const dataTitle = vimeoTube.getAttribute('data-title');
-      videoVimeoTube.innerHTML += '<iframe src="https://player.vimeo.com/video/' + srcID[1] + '?h=b74337f3a8&autoplay=1&title=0&byline=0&portrait=0" width="640" height="360" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" title="' + dataTitle + '" allowfullscreen></iframe>';
+      videoVimeoTube.innerHTML += '<iframe src="https://player.vimeo.com/video/' + srcID[1] + '?h=b74337f3a8&title=0&byline=0&portrait=0" width="640" height="360" frameborder="0" allow="fullscreen; picture-in-picture" title="' + dataTitle + '" allowfullscreen></iframe>';
     });
   });
 }

@@ -33,29 +33,59 @@ function mediaelements() {
         toggleCaptionsButtonWhenOnlyOne: true,
         hideVolumeOnTouchDevices: false,
         iconSprite: image,
+        enableKeyboard: true,
         success: (mediaElement, originalNode, instance) => {
           const container = instance.container;
+
           const captionsButton = container.querySelector('.mejs__captions-button');
-          if (!captionsButton) return;
+          if (captionsButton) {
+            const captionsMenu = container.querySelector('.mejs__captions-selector');
+            if (captionsMenu) {
+              captionsMenu.style.display = 'none';
+              captionsMenu.setAttribute('aria-hidden', 'true');
+              captionsMenu.querySelectorAll('input, label, [tabindex]')
+              .forEach(el => el.setAttribute('tabindex', '-1'));
+            }
 
-          const svgUse = captionsButton.querySelector('svg use');
-          if (!svgUse) return;
+            const svgUse = captionsButton.querySelector('svg use');
+            if (svgUse) {
+              const updateCaptionsIcon = () => {
+                const isEnabled = captionsButton.classList.contains('mejs__captions-enabled');
+                const newHref = `${image}#${isEnabled ? 'icon-captions-fill' : 'icon-captions'}`;
+                svgUse.setAttribute('href', newHref);
+                svgUse.setAttribute('xlink:href', newHref);
+              };
 
-          const updateCaptionsIcon = () => {
-            const isEnabled = captionsButton.classList.contains('mejs__captions-enabled');
-            const newHref = `${image}#${isEnabled ? 'icon-captions-fill' : 'icon-captions'}`;
-            svgUse.setAttribute('href', newHref);
-            svgUse.setAttribute('xlink:href', newHref);
-          };
+              updateCaptionsIcon();
+              const observer = new MutationObserver(updateCaptionsIcon);
+              observer.observe(captionsButton, {
+                attributes: true,
+                attributeFilter: ['class']
+              });
+            }
+          }
 
-          updateCaptionsIcon();
+          const timeRail = container.querySelector('.mejs__time-total[role="slider"]');
+          if (timeRail) {
+            timeRail.addEventListener('keydown', (e) => {
+              if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
+                e.stopImmediatePropagation();
+                e.preventDefault();
 
-          const observer = new MutationObserver(updateCaptionsIcon);
-          observer.observe(captionsButton, {
-            attributes: true,
-            attributeFilter: ['class']
-          });
+                const step = 5;
+                let newTime = mediaElement.currentTime + (e.key === 'ArrowRight' ? step : -step);
+                newTime = Math.max(0, Math.min(mediaElement.duration || 0, newTime));
+
+                if (typeof mediaElement.fastSeek === 'function') {
+                  mediaElement.fastSeek(newTime);
+                } else {
+                  mediaElement.setCurrentTime(newTime);
+                }
+              }
+            }, true);
+          }
         }
+
       });
     });
   }
