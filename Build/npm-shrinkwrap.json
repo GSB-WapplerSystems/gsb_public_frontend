@@ -5392,6 +5392,8 @@
 		},
 		"node_modules/stylelint-config-standard": {
 			"version": "38.0.0",
+			"resolved": "https://registry.npmjs.org/stylelint-config-standard/-/stylelint-config-standard-38.0.0.tgz",
+			"integrity": "sha512-uj3JIX+dpFseqd/DJx8Gy3PcRAJhlEZ2IrlFOc4LUxBX/PNMEQ198x7LCOE2Q5oT9Vw8nyc4CIL78xSqPr6iag==",
 			"dev": true,
 			"funding": [
 				{
