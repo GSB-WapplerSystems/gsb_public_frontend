@@ -71,7 +71,7 @@ h6,
 .h6 {
   hyphens: auto;
   word-break: break-word;
-  word-wrap: break-word;
+  overflow-wrap: break-word;
 
   a {
     span {
