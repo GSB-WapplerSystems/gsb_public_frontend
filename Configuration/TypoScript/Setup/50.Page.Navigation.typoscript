@@ -2,7 +2,7 @@
 #
 # SPDX-License-Identifier: GPL-3.0-or-later
 
-[traverse(site("configuration"),"navType") == "0" || traverse(site("configuration"),"navType") == ""]
+[site('configuration')['settings']['navigation']['gsb-navType'] == "0"]
   page {
     includeCSS {
       navigationTertiaryCss = EXT:gsb_public_frontend/Resources/Public/StyleSheets/navigationPrimary.css
@@ -12,7 +12,7 @@
     }
   }
 [global]
-[traverse(site("configuration"),"navType") == "1"]
+[site('configuration')['settings']['navigation']['gsb-navType'] == "1"]
   page {
     includeCSS {
       navigationTertiaryCss = EXT:gsb_public_frontend/Resources/Public/StyleSheets/navigationSecondary.css
@@ -22,7 +22,7 @@
     }
   }
 [global]
-[traverse(site("configuration"),"navType") == "2"]
+[site('configuration')['settings']['navigation']['gsb-navType'] == "2"]
   page {
     includeCSS {
       navigationTertiaryCss = EXT:gsb_public_frontend/Resources/Public/StyleSheets/navigationTertiary.css
