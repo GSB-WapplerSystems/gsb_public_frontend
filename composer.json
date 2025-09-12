@@ -24,7 +24,7 @@
   ],
   "require": {
     "php": "^8.3",
-    "itzbund/gsb-core": "^4.0@beta",
+    "itzbund/gsb-core": "^4.0@beta || dev-next",
     "typo3/cms-install": "^13.4"
   },
   "require-dev": {
