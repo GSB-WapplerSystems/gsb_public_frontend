@@ -151,7 +151,7 @@
     hyphens: auto;
     margin-bottom: 16px;
     word-break: break-word;
-    word-wrap: break-word;
+    overflow-wrap: break-word;
   }
 
   h2, .h2 {
@@ -162,7 +162,7 @@
     hyphens: auto;
     margin-bottom: 16px;
     word-break: break-word;
-    word-wrap: break-word;
+    overflow-wrap: break-word;
   }
 
   h3, .h3 {
@@ -173,7 +173,7 @@
     hyphens: auto;
     margin-bottom: 16px;
     word-break: break-word;
-    word-wrap: break-word;
+    overflow-wrap: break-word;
   }
 
   h4, .h4 {
@@ -183,7 +183,7 @@
     font-weight: 500;
     hyphens: auto;
     word-break: break-word;
-    word-wrap: break-word;
+    overflow-wrap: break-word;
   }
 
   h5, .h5 {
@@ -193,7 +193,7 @@
     font-weight: 500;
     hyphens: auto;
     word-break: break-word;
-    word-wrap: break-word;
+    overflow-wrap: break-word;
   }
 
   h6, .h6 {
@@ -203,7 +203,7 @@
     font-weight: 400;
     hyphens: auto;
     word-break: break-word;
-    word-wrap: break-word;
+    overflow-wrap: break-word;
   }
 
   .lead {
@@ -215,7 +215,7 @@
     hyphens: auto;
     margin-bottom: 32px;
     word-break: break-word;
-    word-wrap: break-word;
+    overflow-wrap: break-word;
   }
 
   p,
@@ -224,7 +224,7 @@
     font-size: 22px;
     hyphens: auto;
     word-break: break-word;
-    word-wrap: break-word;
+    overflow-wrap: break-word;
   }
 
   a {
@@ -236,7 +236,7 @@
     position: relative;
     text-decoration: underline;
     word-break: break-word;
-    word-wrap: break-word;
+    overflow-wrap: break-word;
   }
 
   ul,

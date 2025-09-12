@@ -322,7 +322,6 @@
       display: none;
 
       @include media-breakpoint-up(md) {
-        clip: auto;
         color: var(--bs-secondary);
         display: block;
         font-size: 17px;
