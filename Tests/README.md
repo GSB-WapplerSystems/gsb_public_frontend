@@ -6,7 +6,7 @@ Dieses Verzeichnis enthält die Unit-Tests für die `gsb_public_frontend` Extens
 
 Die Tests sind nach der TYPO3 Testing Framework Konvention organisiert:
 
-```
+```text
 Tests/
 ├── UnitTestsBootstrap.php
 ├── UnitTests.xml
