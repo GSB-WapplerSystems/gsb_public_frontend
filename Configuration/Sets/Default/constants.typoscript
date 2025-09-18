@@ -2,14 +2,4 @@
 #
 # SPDX-License-Identifier: GPL-3.0-or-later
 
-## include only one file
-## @import 'EXT:mysitepackage/Configuration/TypoScript/randomfile.typoscript'
-
-## import all files width ".typoscript" ending from a folder
-## sorting is alphabetical
-## @import 'EXT:mysitepackage/Configuration/TypoScript/*.typoscript'
-
-## import all files
-## @import 'EXT:mysitepackage/Configuration/TypoScript/'
-
 @import 'EXT:gsb_public_frontend/Configuration/TypoScript/constants.typoscript'
