@@ -4982,8 +4982,6 @@
 		},
 		"node_modules/sass": {
 			"version": "1.93.0",
-			"resolved": "https://registry.npmjs.org/sass/-/sass-1.93.0.tgz",
-			"integrity": "sha512-CQi5/AzCwiubU3dSqRDJ93RfOfg/hhpW1l6wCIvolmehfwgCI35R/0QDs1+R+Ygrl8jFawwwIojE2w47/mf94A==",
 			"dev": true,
 			"license": "MIT",
 			"dependencies": {
@@ -5336,6 +5334,8 @@
 		},
 		"node_modules/stylelint-config-recommended": {
 			"version": "17.0.0",
+			"resolved": "https://registry.npmjs.org/stylelint-config-recommended/-/stylelint-config-recommended-17.0.0.tgz",
+			"integrity": "sha512-WaMSdEiPfZTSFVoYmJbxorJfA610O0tlYuU2aEwY33UQhSPgFbClrVJYWvy3jGJx+XW37O+LyNLiZOEXhKhJmA==",
 			"dev": true,
 			"funding": [
 				{
@@ -5357,6 +5357,8 @@
 		},
 		"node_modules/stylelint-config-recommended-scss": {
 			"version": "16.0.1",
+			"resolved": "https://registry.npmjs.org/stylelint-config-recommended-scss/-/stylelint-config-recommended-scss-16.0.1.tgz",
+			"integrity": "sha512-wfpU6kmTUwPEHMACYdpt5wLM/aS44+sqE8yk82LkOkA7yVpAuTZDwd3m9762d0mRnNCn0JMUx4XfDVDmbb8hTA==",
 			"dev": true,
 			"license": "MIT",
 			"dependencies": {
@@ -5379,6 +5381,8 @@
 		},
 		"node_modules/stylelint-config-standard": {
 			"version": "39.0.0",
+			"resolved": "https://registry.npmjs.org/stylelint-config-standard/-/stylelint-config-standard-39.0.0.tgz",
+			"integrity": "sha512-JabShWORb8Bmc1A47ZyJstran60P3yUdI1zWMpGYPeFiC6xzHXJMkpKAd8EjIhq3HPUplIWWMDJ/xu0AiPd+kA==",
 			"dev": true,
 			"funding": [
 				{
