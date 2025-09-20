@@ -1294,8 +1294,6 @@
 		},
 		"node_modules/@eslint/js": {
 			"version": "9.36.0",
-			"resolved": "https://registry.npmjs.org/@eslint/js/-/js-9.36.0.tgz",
-			"integrity": "sha512-uhCbYtYynH30iZErszX78U+nR3pJU3RHGQ57NXy5QupD4SBVwDeU8TNBy+MjMngc1UyIW9noKqsRqfjQTBU2dw==",
 			"dev": true,
 			"license": "MIT",
 			"engines": {
@@ -2716,8 +2714,6 @@
 		},
 		"node_modules/eslint": {
 			"version": "9.36.0",
-			"resolved": "https://registry.npmjs.org/eslint/-/eslint-9.36.0.tgz",
-			"integrity": "sha512-hB4FIzXovouYzwzECDcUkJ4OcfOEkXTv2zRY6B9bkwjx/cprAq0uvm1nl7zvQ0/TsUk0zQiN4uPfJpB9m+rPMQ==",
 			"dev": true,
 			"license": "MIT",
 			"dependencies": {
@@ -4986,6 +4982,8 @@
 		},
 		"node_modules/sass": {
 			"version": "1.92.1",
+			"resolved": "https://registry.npmjs.org/sass/-/sass-1.92.1.tgz",
+			"integrity": "sha512-ffmsdbwqb3XeyR8jJR6KelIXARM9bFQe8A6Q3W4Klmwy5Ckd5gz7jgUNHo4UOqutU5Sk1DtKLbpDP0nLCg1xqQ==",
 			"dev": true,
 			"license": "MIT",
 			"dependencies": {
@@ -5338,8 +5336,6 @@
 		},
 		"node_modules/stylelint-config-recommended": {
 			"version": "17.0.0",
-			"resolved": "https://registry.npmjs.org/stylelint-config-recommended/-/stylelint-config-recommended-17.0.0.tgz",
-			"integrity": "sha512-WaMSdEiPfZTSFVoYmJbxorJfA610O0tlYuU2aEwY33UQhSPgFbClrVJYWvy3jGJx+XW37O+LyNLiZOEXhKhJmA==",
 			"dev": true,
 			"funding": [
 				{
@@ -5361,8 +5357,6 @@
 		},
 		"node_modules/stylelint-config-recommended-scss": {
 			"version": "16.0.1",
-			"resolved": "https://registry.npmjs.org/stylelint-config-recommended-scss/-/stylelint-config-recommended-scss-16.0.1.tgz",
-			"integrity": "sha512-wfpU6kmTUwPEHMACYdpt5wLM/aS44+sqE8yk82LkOkA7yVpAuTZDwd3m9762d0mRnNCn0JMUx4XfDVDmbb8hTA==",
 			"dev": true,
 			"license": "MIT",
 			"dependencies": {
@@ -5385,8 +5379,6 @@
 		},
 		"node_modules/stylelint-config-standard": {
 			"version": "39.0.0",
-			"resolved": "https://registry.npmjs.org/stylelint-config-standard/-/stylelint-config-standard-39.0.0.tgz",
-			"integrity": "sha512-JabShWORb8Bmc1A47ZyJstran60P3yUdI1zWMpGYPeFiC6xzHXJMkpKAd8EjIhq3HPUplIWWMDJ/xu0AiPd+kA==",
 			"dev": true,
 			"funding": [
 				{
@@ -5591,8 +5583,6 @@
 		},
 		"node_modules/swiper": {
 			"version": "12.0.2",
-			"resolved": "https://registry.npmjs.org/swiper/-/swiper-12.0.2.tgz",
-			"integrity": "sha512-y8F6fDGXmTVVgwqJj6I00l4FdGuhpFJn0U/9Ucn1MwWOw3NdLV8aH88pZOjyhBgU/6PyBlUx+JuAQ5KMWz906Q==",
 			"funding": [
 				{
 					"type": "patreon",
