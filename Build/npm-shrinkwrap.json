@@ -1294,8 +1294,6 @@
 		},
 		"node_modules/@eslint/js": {
 			"version": "9.36.0",
-			"resolved": "https://registry.npmjs.org/@eslint/js/-/js-9.36.0.tgz",
-			"integrity": "sha512-uhCbYtYynH30iZErszX78U+nR3pJU3RHGQ57NXy5QupD4SBVwDeU8TNBy+MjMngc1UyIW9noKqsRqfjQTBU2dw==",
 			"dev": true,
 			"license": "MIT",
 			"engines": {
@@ -2716,8 +2714,6 @@
 		},
 		"node_modules/eslint": {
 			"version": "9.36.0",
-			"resolved": "https://registry.npmjs.org/eslint/-/eslint-9.36.0.tgz",
-			"integrity": "sha512-hB4FIzXovouYzwzECDcUkJ4OcfOEkXTv2zRY6B9bkwjx/cprAq0uvm1nl7zvQ0/TsUk0zQiN4uPfJpB9m+rPMQ==",
 			"dev": true,
 			"license": "MIT",
 			"dependencies": {
@@ -4986,8 +4982,6 @@
 		},
 		"node_modules/sass": {
 			"version": "1.93.0",
-			"resolved": "https://registry.npmjs.org/sass/-/sass-1.93.0.tgz",
-			"integrity": "sha512-CQi5/AzCwiubU3dSqRDJ93RfOfg/hhpW1l6wCIvolmehfwgCI35R/0QDs1+R+Ygrl8jFawwwIojE2w47/mf94A==",
 			"dev": true,
 			"license": "MIT",
 			"dependencies": {
@@ -5589,8 +5583,6 @@
 		},
 		"node_modules/swiper": {
 			"version": "12.0.2",
-			"resolved": "https://registry.npmjs.org/swiper/-/swiper-12.0.2.tgz",
-			"integrity": "sha512-y8F6fDGXmTVVgwqJj6I00l4FdGuhpFJn0U/9Ucn1MwWOw3NdLV8aH88pZOjyhBgU/6PyBlUx+JuAQ5KMWz906Q==",
 			"funding": [
 				{
 					"type": "patreon",
