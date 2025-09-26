@@ -28,19 +28,93 @@ The best way to install this extension is to start with the [GSB Sitepackage Kic
 In a composer-based TYPO3 installation you can install the extension `EXT:gsb_public_frontend` via composer:
 
 ```sh
-composer require itzbund/gsb-public-frontend
+  composer require itzbund/gsb-public-frontend
 ```
 
-In TYPO3 installations above version 11.5 the extension will be automatically installed. You do not have to activate it manually.
+## Feature Flags
 
-## Upgrading from `EXT:gsb_frontend`
+This document explains how to use feature flags. We separate between two different kinds of feature flags:
 
-There is no configuration needed for `EXT:gsb_private_frontend` once it is installed, but the static Typoscript template of `EXT:gsb_public_frontend` has to be added. This can be done by running the upgarde wizard provided by `EXT:gsb_public_frontend`,
-or by adding the static typoscript template for `EXT:gsb_public_frontend` in the all places where the static typoscript template for `EXT:gsb_frontend` was added.
+### Feature
 
-On the command line you can upgrade via `vendor/bin/typo3 upgrade:run gsbpublicfrontend_verifyConfigurationWizard` (on standard composer based installations. Otherwise: depending on your project structure).
+Feature flags allow you to enable or disable specific features in your installation. \
+This is of particular importance to disable features that have not passed the approval process.
 
-See the [official documentation for upgrade wizards][typo3-upgrade-wizard] for other options.
+### Optional
+
+Optional flags allow you to (de-)activate specific features for your installation. \
+A practical use for these is the (de-)activation of an extension.
+
+For more information about feature flags in TYPO3, please refer to the official [TYPO3 Documentation on Feature Flags](https://docs.typo3.org/m/typo3/reference-coreapi/13.4/en-us/ApiOverview/FeatureToggleApi/Index.html).
+
+### Feature Flag Configuration
+
+Feature and Optional flags are configured in the `.env` or the `local-dev/.ddev/docker-compose.environment.yaml` file on ddev machine. To add a feature flag, use the following syntax:
+
+```yaml
+# FEATURE FLAG
+- TYPO3__SYS__features__GSB11_FEATURE_123_NEW_FEATURE=%const(bool:true)%
+# OPTIONAL FLAG
+- TYPO3__SYS__features__GSB11_OPTION_123_ENABLE_EXTENSION=%const(bool:true)%
+```
+
+In this example, both feature flags, `GSB11_FEATURE_123_NEW_FEATURE` and `GSB11_OPTION_123_ENABLE_EXTENSION`,
+are set to `true`. To disable the feature, change the value to `false` or delete the setting.
+
+#### Feature Flag Truth Table
+
+This table illustrates the behavior of feature flags in various states.
+
+| Feature Flag State      | Evaluated Value | Description                              |
+|-------------------------|-----------------|------------------------------------------|
+| `featureFlag = true`    | `true`          | The feature is explicitly enabled.       |
+| `featureFlag = false`   | `false`         | The feature is explicitly disabled.      |
+| `featureFlag = ''`      | `false`         | An empty value is treated as `false`.    |
+| `featureFlag not exist` | `false`         | A non-existent flag defaults to `false`. |
+
+### Usage in PHP Code
+
+To use a feature flag in your PHP code, you can check the flag's value with the `isFeatureEnabled()` method of the `Features` class:
+
+```php
+if (GeneralUtility::makeInstance(Features::class)->isFeatureEnabled('GSB11_FEATURE_123_NEW_FEATURE')) {
+    echo 'Feature is enabled';
+
+    // Feature-specific code
+    ...
+}
+```
+
+### Usage in Fluid Templates
+
+Feature flags can also be checked in your Fluid templates with TYPO3's [Feature ViewHelper](https://docs.typo3.org/other/typo3/view-helper-reference/13.4/en-us/Global/Feature.html).
+
+#### Basic usage
+
+```html
+<f:feature name="GSB11_FEATURE_123_NEW_FEATURE">
+   This is being shown if the flag is enabled
+</f:feature>
+```
+
+#### Feature > then > else
+
+```html
+<f:feature name="GSB11_OPTION_123_ENABLE_EXTENSION">
+    <f:then>
+        Flag is enabled
+    </f:then>
+    <f:else>
+        Flag is undefined or not enabled
+    </f:else>
+</f:feature>
+```
+
+### Current feature flags of `gsb_public_frontend`
+
+| Feature flag   | Description |
+|----------------|-------------|
+| currently none | -           |
 
 ## Usage
 
