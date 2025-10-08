@@ -13,8 +13,6 @@ SPDX-License-Identifier: GPL-3.0-or-later
 
 The extension `gsb_public_frontend` contains the assets for building a website with Government Side Builder&nbsp;11.
 
-> Note: If you have installed `gsb_frontend`, the combination of `EXT:gsb_public_frontend` and `EXT:gsb_private_frontend` is a direct replacement. See the documentation in this [README.md](#upgrading-from-extgsb_frontend)
-
 It is part of the Government Side Builder&nbsp;11.
 
 [Learn more about the GSB&nbsp;11][gsb11-readme-url].
@@ -133,4 +131,3 @@ To get started, have a look at our [detailed contribution walkthrough][contribut
 [contribution-url]: https://git.gsb-itzbund.de/gsb11/extensions/gitlab-profile/-/blob/main/CONTRIBUTING.md
 [typo3-image]: https://img.shields.io/badge/TYPO3-13-orange.svg
 [typo3-url]: https://get.typo3.org/version/13
-[typo3-upgrade-wizard]: https://docs.typo3.org/m/typo3/reference-coreapi/main/en-us/Administration/Upgrade/Major/PostupgradeTasks/Index.html#run-the-upgrade-wizard
