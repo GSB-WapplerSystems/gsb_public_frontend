@@ -1,0 +1,4 @@
+name: itzbund-gsb/public-frontend
+label: GSB11 Public Frontend
+dependencies:
+  - typo3/fluid-styled-content
