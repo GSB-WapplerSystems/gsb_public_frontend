@@ -23,7 +23,7 @@
     }
   ],
   "require": {
-    "itzbund/gsb-core": "^3.0@rc || dev-main",
+    "itzbund/gsb-core": "^3.0@rc || 12.x-dev",
     "typo3/cms-install": "^12.4"
   },
   "require-dev": {
@@ -74,9 +74,6 @@
     "sort-packages": true
   },
   "extra": {
-    "branch-alias": {
-      "dev-main": "1.x-dev"
-    },
     "typo3/cms": {
       "cms-package-dir": "{$vendor-dir}/typo3/cms",
       "extension-key": "gsb_public_frontend",
