@@ -52,30 +52,45 @@
     }
   }
 
-  .btn-close {
-    background: var(--bs-secondary);
-    border-radius: 50%;
-    margin: 0;
-    mask-image: url("../Images/Icons/icon-close.svg");
-    mask-position: center;
-    mask-repeat: no-repeat;
-    mask-size: 40px;
-    padding: 0;
+  .btn-close-wrapper {
+    position: relative;
+    display: inline-block;
+    height: 40px;
 
-    &:hover,
-    &:focus,
-    &:active {
-      outline: 1px solid var(--bs-secondary) !important;
-      outline-offset: 2px;
+    .btn-close {
+      width: 40px;
+      height: 40px;
+      background: var(--bs-secondary);
+      border-radius: 50%;
+      margin: 0;
+      mask-image: url("../Images/Icons/icon-close.svg");
+      mask-position: center;
+      mask-repeat: no-repeat;
+      mask-size: 40px;
+      padding: 0;
+      border: none;
+      outline: none;
+
+      @media (forced-colors: active) {
+        background-color: transparent;
+        background-image: url("../Images/Icons/icon-close.svg");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: 40px;
+        mask: none !important;
+      }
     }
 
-    @media (forced-colors: active) {
-      background-color: transparent;
-      background-image: url("../Images/Icons/icon-close.svg");
-      background-position: center;
-      background-repeat: no-repeat;
-      background-size: 40px;
-      mask: none !important;
+    &:has(.btn-close:focus-visible),
+    &:has(.btn-close:focus) {
+      &::after {
+        content: "";
+        position: absolute;
+        inset: -4px;
+        border-radius: 50%;
+        border: 2px solid var(--bs-secondary);
+        pointer-events: none;
+      }
     }
   }
 }
