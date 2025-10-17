@@ -81,15 +81,22 @@
       }
     }
 
+    &:has(.btn-close:hover),
     &:has(.btn-close:focus-visible),
     &:has(.btn-close:focus) {
       &::after {
         content: "";
         position: absolute;
-        inset: -4px;
         border-radius: 50%;
         border: 2px solid var(--bs-secondary);
         pointer-events: none;
+      }
+    }
+
+    &:has(.btn-close:focus-visible),
+    &:has(.btn-close:focus) {
+      &::after {
+        inset: -4px;
       }
     }
   }
