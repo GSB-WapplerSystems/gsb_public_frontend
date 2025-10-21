@@ -2,14 +2,29 @@
 #
 # SPDX-License-Identifier: GPL-3.0-or-later
 
-#######################
-#### Template Path ####
-#######################
-
 lib {
   containerContentElement {
-    templateRootPaths {
-      30 = EXT:gsb_public_frontend/Resources/Private/Templates/Container/
+    partialRootPaths {
+      40 = EXT:gsb_public_frontend/Resources/Private/Partials/Asset/
     }
   }
 }
+
+tt_content {
+  audio {
+    partialRootPaths {
+      400 = EXT:gsb_public_frontend/Resources/Private/Partials/Asset/
+    }
+  }
+  gallery {
+    partialRootPaths {
+      400 = EXT:gsb_public_frontend/Resources/Private/Partials/Asset/
+    }
+  }
+  video {
+    partialRootPaths {
+      400 = EXT:gsb_public_frontend/Resources/Private/Partials/Asset/
+    }
+  }
+}
+
