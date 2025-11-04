@@ -16,11 +16,11 @@
 				"swiper": "12.0.3"
 			},
 			"devDependencies": {
-				"@eslint/js": "9.39.0",
+				"@eslint/js": "9.39.1",
 				"autoprefixer": "10.4.21",
 				"copy-webpack-plugin": "13.0.1",
 				"css-loader": "7.1.2",
-				"eslint": "9.39.0",
+				"eslint": "9.39.1",
 				"eslint-formatter-junit": "9.0.1",
 				"eslint-webpack-plugin": "5.0.2",
 				"fast-glob": "3.3.3",
@@ -1384,7 +1384,9 @@
 			}
 		},
 		"node_modules/@eslint/js": {
-			"version": "9.39.0",
+			"version": "9.39.1",
+			"resolved": "https://registry.npmjs.org/@eslint/js/-/js-9.39.1.tgz",
+			"integrity": "sha512-S26Stp4zCy88tH94QbBv3XCuzRQiZ9yXofEILmglYTh/Ug/a9/umqvgFtYBAo3Lp0nsI/5/qH1CCrbdK3AP1Tw==",
 			"dev": true,
 			"license": "MIT",
 			"engines": {
@@ -3042,7 +3044,9 @@
 			}
 		},
 		"node_modules/eslint": {
-			"version": "9.39.0",
+			"version": "9.39.1",
+			"resolved": "https://registry.npmjs.org/eslint/-/eslint-9.39.1.tgz",
+			"integrity": "sha512-BhHmn2yNOFA9H9JmmIVKJmd288g9hrVRDkdoIgRCRuSySRUHH7r/DI6aAXW9T1WwUuY3DFgrcaqB+deURBLR5g==",
 			"dev": true,
 			"license": "MIT",
 			"peer": true,
@@ -3053,7 +3057,7 @@
 				"@eslint/config-helpers": "^0.4.2",
 				"@eslint/core": "^0.17.0",
 				"@eslint/eslintrc": "^3.3.1",
-				"@eslint/js": "9.39.0",
+				"@eslint/js": "9.39.1",
 				"@eslint/plugin-kit": "^0.4.1",
 				"@humanfs/node": "^0.16.6",
 				"@humanwhocodes/module-importer": "^1.0.1",
