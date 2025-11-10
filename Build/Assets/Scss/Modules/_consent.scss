@@ -1,0 +1,126 @@
+/*
+ * SPDX-FileCopyrightText: 2025 Bundesrepublik Deutschland, vertreten durch das BMI/ITZBund
+ *
+ * SPDX-License-Identifier: GPL-3.0-or-later
+ */
+
+.dsgvo {
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  position: relative;
+  text-align: center;
+
+  &-overlay {
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    inset: 0;
+    background: rgb(255 255 255 / 90%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    z-index: 2;
+    padding: 2rem;
+  }
+
+  &-text {
+    align-items: center;
+    color: var(--bs-quaternary);
+    display: flex;
+    flex-flow: column;
+    height: 100%;
+    justify-content: center;
+    padding: 10px;
+    position: absolute;
+    width: 100%;
+
+    @include media-breakpoint-up(md) {
+      padding: 20px;
+    }
+
+    @include media-breakpoint-up(lg) {
+      padding: 40px;
+    }
+
+    h3 {
+      color: var(--bs-black) !important;
+      font-size: 18px !important;
+      margin: 0 !important;
+      max-width: 100%;
+      padding: 0 !important;
+
+      @include media-breakpoint-up(lg) {
+        font-size: 20px !important;
+      }
+
+      &::after {
+        display: none !important;
+      }
+    }
+
+    p {
+      background-color: $white;
+      border: 2px solid var(--bs-secondary);
+      color: var(--bs-black) !important;
+      font-size: 12px !important;
+      font-weight: 400;
+      hyphens: auto;
+      line-height: 1.6;
+      margin-bottom: 0;
+      max-width: 100%;
+      padding: 8px;
+      word-break: break-word;
+      overflow-wrap: break-word;
+
+      @include media-breakpoint-up(sm) {
+        font-size: 15px !important;
+        font-weight: 400;
+      }
+
+      @include media-breakpoint-up(md) {
+        font-size: 15px !important;
+        max-width: 90%;
+      }
+
+      @include media-breakpoint-up(lg) {
+        font-size: 16px !important;
+        max-width: 80%;
+      }
+
+      a {
+        color: var(--bs-secondary) !important;
+        display: inline;
+        font-size: 12px !important;
+        font-weight: 400;
+        outline-color: var(--bs-secondary) !important;
+
+        @include media-breakpoint-up(sm) {
+          font-size: 15px !important;
+        }
+
+        @include media-breakpoint-up(lg) {
+          font-size: 16px !important;
+        }
+
+        &.external-link {
+          text-decoration: underline;
+
+          &::before {
+            left: 2px;
+            top: 1px;
+            width: 14px;
+          }
+        }
+      }
+    }
+  }
+
+  .external-webcomponent {
+    display: block;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+  }
+}
