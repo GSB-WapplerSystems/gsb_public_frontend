@@ -12,7 +12,13 @@ function youtube() {
       const srcID = src.split('=');
       const dataTitle = videoTube.getAttribute('data-title');
       videoTube.remove();
-      videoYouTube.innerHTML += '<iframe src="https://www.youtube-nocookie.com/embed/' + srcID[1] + '?autoplay=1&amp;autohide=1&amp;controls=1&amp;enablejsapi=1&amp;origin=https%3A%2F%2Fmpeltzer.ddev.docker" allowfullscreen="" width="1920" height="1080" class="video-embed-item" title="' + dataTitle + '" allow="fullscreen" style="max-width: 100%;height: auto;aspect-ratio: 16/9;"></iframe>';
+      videoYouTube.innerHTML +=
+          '<iframe src="https://www.youtube-nocookie.com/embed/' + srcID[1] +
+          '?autoplay=1&amp;autohide=1&amp;controls=1&amp;enablejsapi=1" ' +
+          'allowfullscreen="" width="1920" height="1080" class="video-embed-item" ' +
+          'referrerpolicy="strict-origin-when-cross-origin" ' +
+          'title="' + dataTitle + '" allow="fullscreen; picture-in-picture" ' +
+          'style="max-width: 100%;height: auto;aspect-ratio: 16/9;"></iframe>';
     });
   });
 }

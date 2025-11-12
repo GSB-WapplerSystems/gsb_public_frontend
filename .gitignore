@@ -1,8 +1,14 @@
 .idea
 vendor
 composer.lock
+Tests/.phpunit.cache
 .DS_Store
-/Build/node_modules/
-/Build/reports/
 /auth.json
-/.vscode/
+public
+.hadolint.yaml
+.mega-linter.yml
+.yamllint.yml
+kics.yml
+.phplint.cache
+megalinter-reports
+megalinter-yaml

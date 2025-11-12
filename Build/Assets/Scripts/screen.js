@@ -23,6 +23,7 @@ import 'bootstrap/js/dist/toast.js';
 import 'bootstrap/js/dist/tooltip.js';
 
 // Modules
+import './code/glossaryDefinitionModal.js';
 import './code/moveHeaderDate.js';
 import './code/modalGallery.js';
 import './code/resizeListener.js';
