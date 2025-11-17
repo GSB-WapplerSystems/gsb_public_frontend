@@ -87,8 +87,9 @@
       &::after {
         content: "";
         position: absolute;
+        inset: -4px;
         border-radius: 50%;
-        border: 2px solid var(--bs-secondary);
+        border: 1px solid var(--bs-secondary);
         pointer-events: none;
       }
     }
@@ -96,7 +97,7 @@
     &:has(.btn-close:focus-visible),
     &:has(.btn-close:focus) {
       &::after {
-        inset: -4px;
+        border: 2px solid var(--bs-secondary);
       }
     }
   }
