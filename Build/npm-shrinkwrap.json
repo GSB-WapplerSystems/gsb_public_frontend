@@ -3103,8 +3103,6 @@
 		},
 		"node_modules/eslint-formatter-junit": {
 			"version": "8.40.0",
-			"resolved": "https://registry.npmjs.org/eslint-formatter-junit/-/eslint-formatter-junit-8.40.0.tgz",
-			"integrity": "sha512-brB5r40UlMbd/BcmPIxUy/UA4GSGkuA1YRTDX4I5mEjra1asxmjUTWetf65JqVMo2kg96ZIZjRutktcHCIy+Gw==",
 			"dev": true,
 			"license": "MIT",
 			"engines": {
@@ -3896,6 +3894,8 @@
 		},
 		"node_modules/mediaelement": {
 			"version": "7.0.7",
+			"resolved": "https://registry.npmjs.org/mediaelement/-/mediaelement-7.0.7.tgz",
+			"integrity": "sha512-NstTSj21B5ow+ZmINIFkpzXrgpwLf5SMHD0bIihIfPIQZ8U4z4YsAlreJMqfukU9TmdusIGki1M7V9ILlZkYEA==",
 			"license": "MIT",
 			"dependencies": {
 				"global": "^4.3.1",
@@ -5333,8 +5333,6 @@
 		},
 		"node_modules/sass": {
 			"version": "1.93.3",
-			"resolved": "https://registry.npmjs.org/sass/-/sass-1.93.3.tgz",
-			"integrity": "sha512-elOcIZRTM76dvxNAjqYrucTSI0teAF/L2Lv0s6f6b7FOwcwIuA357bIE871580AjHJuSvLIRUosgV+lIWx6Rgg==",
 			"dev": true,
 			"license": "MIT",
 			"peer": true,
@@ -6219,8 +6217,6 @@
 		},
 		"node_modules/webpack": {
 			"version": "5.102.0",
-			"resolved": "https://registry.npmjs.org/webpack/-/webpack-5.102.0.tgz",
-			"integrity": "sha512-hUtqAR3ZLVEYDEABdBioQCIqSoguHbFn1K7WlPPWSuXmx0031BD73PSE35jKyftdSh4YLDoQNgK4pqBt5Q82MA==",
 			"dev": true,
 			"license": "MIT",
 			"peer": true,
