@@ -11,7 +11,9 @@
 
   &-wrapper {
     align-items: flex-start;
-    display: flex;
+    display: inline-flex;
+    background-color:white;
+    forced-color-adjust: none;
   }
 
   a {
