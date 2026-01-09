@@ -8,10 +8,12 @@
 
 .logo {
   margin-right: 60px;
+  forced-color-adjust: none;
 
   &-wrapper {
     align-items: flex-start;
-    display: flex;
+    display: inline-flex;
+    background-color:white;
   }
 
   a {
