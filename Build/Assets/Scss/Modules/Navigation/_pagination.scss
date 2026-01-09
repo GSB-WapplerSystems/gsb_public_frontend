@@ -79,6 +79,13 @@
       @include media-breakpoint-up(sm) {
         width: 42px;
       }
+
+      @media (forced-colors: active) {
+        &[aria-current="page"] {
+          text-decoration: underline;
+          text-decoration-thickness: 2px;
+        }
+      }
     }
 
     &-nolink {
