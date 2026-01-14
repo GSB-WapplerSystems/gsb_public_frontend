@@ -79,6 +79,12 @@
   }
 }
 
+.ce-gallery {
+  .figure {
+    display: inline-block;
+  }
+}
+
 .count {
   background-color: var(--bs-secondary);
   border-radius: 5px;
