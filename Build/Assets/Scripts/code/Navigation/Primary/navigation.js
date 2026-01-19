@@ -48,6 +48,7 @@ function mainNavigationMobile() {
   );
 
   document.querySelectorAll('.btn-open').forEach(button => {
+    button.firstElementChild.textContent = openButtonMessage;
     button.addEventListener('click', () => {
       const buttonText = button.firstElementChild;
       buttonText.textContent = buttonText.textContent === closeButtonMessage ? openButtonMessage : closeButtonMessage;
@@ -102,7 +103,11 @@ function toggleAriaLabelAndTitle(element, openLabel, closeLabel) {
 }
 
 document.querySelectorAll('.first-nav-btn, .first-child-btn, .dropdown-item-btn').forEach(button => {
+  button.setAttribute('title', openButtonMessage);
   button.addEventListener('click', () => {
+    button.closest('ul').querySelectorAll(':scope > .first-nav-btn, .first-child-btn, .dropdown-item-btn').forEach(siblingButtons => {
+      if (siblingButtons !== button) siblingButtons.setAttribute('title', openButtonMessage);
+    });
     toggleAriaLabelAndTitle(button, openButtonMessage, closeButtonMessage);
   });
 });
