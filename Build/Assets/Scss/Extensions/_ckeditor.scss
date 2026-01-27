@@ -210,7 +210,6 @@
     display: block;
     font-family: var(--bs-font-serif);
     font-size: 28px;
-    font-style: italic;
     font-weight: 400;
     hyphens: auto;
     margin-bottom: 32px;
@@ -256,7 +255,7 @@
     font-weight: 700;
   }
 
-  .em {
+  .em, em, i {
     font-style: italic;
   }
 
@@ -264,7 +263,6 @@
     color: $gray-700;
     display: inline-block !important;
     font-size: 22px;
-    font-style: italic;
     height: auto !important;
     overflow: visible !important;
     position: relative !important;
@@ -346,7 +344,6 @@
       p {
         @include font-size(36px);
         font-family: var(--bs-font-serif);
-        font-style: italic;
         letter-spacing: 1px;
         text-align: center;
 

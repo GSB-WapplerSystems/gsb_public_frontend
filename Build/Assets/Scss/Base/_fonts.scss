@@ -4,26 +4,26 @@
  * SPDX-License-Identifier: GPL-3.0-or-later
  */
 
-@include font-face("BundesSans", "../Fonts/OpenSans-Regular", 400, normal, woff2);
-@include font-face("BundesSans", "../Fonts/OpenSans-Italic", 400, italic, woff2);
-@include font-face("BundesSans", "../Fonts/OpenSans-Bold", 700, normal, woff2);
-@include font-face("BundesSans", "../Fonts/OpenSans-BoldItalic", 700, italic, woff2);
-@include font-face("BundesSans", "../Fonts/OpenSans-SemiBold", 500, normal, woff2);
-@include font-face("BundesSerif", "../Fonts/OpenSans-Regular", 400, normal, woff2);
-@include font-face("BundesSerif", "../Fonts/OpenSans-Italic", 400, italic, woff2);
+@include font-face("GSBPublicSans", "../Fonts/OpenSans-Regular", 400, normal, woff2);
+@include font-face("GSBPublicSans", "../Fonts/OpenSans-Italic", 400, italic, woff2);
+@include font-face("GSBPublicSans", "../Fonts/OpenSans-Bold", 700, normal, woff2);
+@include font-face("GSBPublicSans", "../Fonts/OpenSans-BoldItalic", 700, italic, woff2);
+@include font-face("GSBPublicSans", "../Fonts/OpenSans-SemiBold", 500, normal, woff2);
+@include font-face("GSBPublicSerif", "../Fonts/OpenSans-Regular", 400, normal, woff2);
+@include font-face("GSBPublicSerif", "../Fonts/OpenSans-Italic", 400, italic, woff2);
 
-%bundessansweb {
-  font-family: BundesSans, "Helvetica Neue", Helvetica, Arial, sans-serif;
+%gsbpublicsansweb {
+  font-family: GSBPublicSans, "Helvetica Neue", Helvetica, Arial, sans-serif;
 }
 
-@mixin bundessansweb {
-  font-family: BundesSans, "Helvetica Neue", Helvetica, Arial, sans-serif;
+@mixin gsbpublicsansweb {
+  font-family: GSBPublicSans, "Helvetica Neue", Helvetica, Arial, sans-serif;
 }
 
-%bundesserifweb {
-  font-family: BundesSerif, "Helvetica Neue", Helvetica, Arial, sans-serif;
+%gsbpublicserifweb {
+  font-family: GSBPublicSans, "Helvetica Neue", Helvetica, Arial, sans-serif;
 }
 
-@mixin bundesserifweb {
-  font-family: BundesSerif, "Helvetica Neue", Helvetica, Arial, sans-serif;
+@mixin gsbpublicserifweb {
+  font-family: GSBPublicSans, "Helvetica Neue", Helvetica, Arial, sans-serif;
 }
